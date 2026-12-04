@@ -1,0 +1,1201 @@
+order_id,order_date,customer_id,region,city,category,product,quantity,unit_price,discount_pct,revenue,cost,profit,payment_method
+ORD00001,2024-02-02,C0058,North,Delhi,Furniture,Desk,4,9416.04,0.05,35780.95,30131.33,5649.62,Credit Card
+ORD00002,2024-10-09,C0152,North,Jaipur,Fashion,Backpack,2,1822.9,0.0,3645.8,2479.14,1166.66,Net Banking
+ORD00003,2024-08-26,C0060,North,Delhi,Electronics,Smartphone,3,23028.67,0.05,65631.71,58032.25,7599.46,Cash
+ORD00004,2024-06-09,C0184,Central,Bhopal,Fashion,Backpack,3,1781.49,0.05,5077.25,3634.24,1443.01,Cash
+ORD00005,2024-06-07,C0072,West,Mumbai,Fashion,Running Shoes,2,3280.01,0.2,5248.02,4592.01,656.01,UPI
+ORD00006,2024-11-09,C0072,South,Hyderabad,Stationery,Pen Set,4,267.48,0.1,962.93,641.95,320.98,Credit Card
+ORD00007,2024-02-01,C0098,South,Chennai,Electronics,Smartphone,4,23296.53,0.0,93186.12,78276.34,14909.78,UPI
+ORD00008,2024-09-11,C0207,East,Bhubaneswar,Home Appliances,Coffee Maker,2,4133.79,0.1,7440.82,6283.36,1157.46,UPI
+ORD00009,2024-03-14,C0021,West,Ahmedabad,Electronics,Smartphone,2,22973.21,0.15,39054.46,38594.99,459.47,Cash
+ORD00010,2024-02-04,C0148,East,Patna,Home Appliances,Coffee Maker,4,4135.74,0.1,14888.66,12572.65,2316.01,Credit Card
+ORD00011,2024-07-11,C0021,North,Delhi,Furniture,Office Chair,4,6406.88,0.1,23064.77,19989.47,3075.3,Credit Card
+ORD00012,2024-12-22,C0163,North,Chandigarh,Furniture,Desk,3,9074.04,0.15,23138.8,21777.7,1361.1,Debit Card
+ORD00013,2024-09-25,C0172,South,Chennai,Stationery,Notebook,3,117.81,0.05,335.76,229.73,106.03,Debit Card
+ORD00014,2024-10-04,C0187,North,Jaipur,Electronics,Headphones,4,2262.57,0.2,7240.22,6516.2,724.02,Credit Card
+ORD00015,2024-09-18,C0237,South,Chennai,Stationery,Pen Set,4,234.47,0.1,844.09,562.73,281.36,Cash
+ORD00016,2024-10-13,C0059,South,Hyderabad,Stationery,Notebook,2,122.16,0.0,244.32,158.81,85.51,UPI
+ORD00017,2024-07-06,C0055,East,Bhubaneswar,Furniture,Desk,1,9923.75,0.0,9923.75,7939.0,1984.75,Cash
+ORD00018,2024-02-16,C0227,East,Kolkata,Fashion,Running Shoes,4,3129.71,0.15,10641.01,8763.19,1877.82,Net Banking
+ORD00019,2024-11-02,C0191,South,Chennai,Electronics,Headphones,3,2241.67,0.05,6388.76,4842.01,1546.75,Cash
+ORD00020,2024-06-13,C0230,Central,Indore,Home Appliances,Coffee Maker,4,4209.48,0.15,14312.23,12796.82,1515.41,Cash
+ORD00021,2024-07-01,C0131,West,Pune,Furniture,Office Chair,1,6398.83,0.05,6078.89,4991.09,1087.8,Net Banking
+ORD00022,2024-05-15,C0161,North,Delhi,Electronics,Smartphone,1,24451.95,0.05,23229.35,20539.64,2689.71,Credit Card
+ORD00023,2024-03-07,C0098,West,Ahmedabad,Electronics,Smartphone,2,24197.63,0.15,41135.97,40652.02,483.95,Cash
+ORD00024,2024-12-04,C0221,West,Ahmedabad,Furniture,Desk,1,9026.61,0.2,7221.29,7221.29,0.0,UPI
+ORD00025,2024-10-12,C0197,North,Jaipur,Fashion,Backpack,3,1749.18,0.1,4722.79,3568.33,1154.46,Debit Card
+ORD00026,2024-08-23,C0117,North,Chandigarh,Stationery,Pen Set,4,238.78,0.05,907.36,573.07,334.29,UPI
+ORD00027,2024-05-26,C0234,East,Patna,Electronics,Headphones,2,2218.61,0.2,3549.78,3194.8,354.98,UPI
+ORD00028,2024-10-27,C0051,East,Patna,Fashion,Backpack,4,1761.32,0.2,5636.22,4790.79,845.43,Credit Card
+ORD00029,2024-07-18,C0236,East,Kolkata,Fashion,Backpack,1,1772.24,0.2,1417.79,1205.12,212.67,UPI
+ORD00030,2024-06-10,C0029,Central,Indore,Fashion,Running Shoes,3,3203.6,0.0,9610.8,6727.56,2883.24,Debit Card
+ORD00031,2024-06-13,C0225,East,Kolkata,Electronics,Laptop,4,50872.21,0.05,193314.4,175000.4,18314.0,Cash
+ORD00032,2024-03-23,C0195,North,Delhi,Fashion,Running Shoes,3,3252.77,0.0,9758.31,6830.82,2927.49,Cash
+ORD00033,2024-02-03,C0043,South,Bengaluru,Fashion,Running Shoes,4,3153.9,0.2,10092.48,8830.92,1261.56,Debit Card
+ORD00034,2024-07-21,C0238,Central,Nagpur,Stationery,Pen Set,2,261.92,0.05,497.65,314.3,183.35,Cash
+ORD00035,2024-11-20,C0172,South,Hyderabad,Furniture,Desk,2,8697.75,0.15,14786.17,13916.4,869.77,Debit Card
+ORD00036,2024-01-24,C0064,West,Ahmedabad,Fashion,Running Shoes,1,3380.42,0.0,3380.42,2366.29,1014.13,Credit Card
+ORD00037,2024-11-09,C0142,North,Chandigarh,Electronics,Laptop,4,51262.41,0.2,164039.71,176342.69,-12302.98,Credit Card
+ORD00038,2024-10-29,C0182,Central,Bhopal,Electronics,Laptop,4,48474.95,0.0,193899.8,166753.83,27145.97,UPI
+ORD00039,2024-04-11,C0019,South,Bengaluru,Electronics,Laptop,2,51479.07,0.1,92662.33,88544.0,4118.33,Cash
+ORD00040,2024-08-18,C0139,South,Chennai,Fashion,Running Shoes,2,3178.73,0.05,6039.59,4450.22,1589.37,Credit Card
+ORD00041,2024-03-01,C0201,Central,Nagpur,Fashion,Running Shoes,4,3264.91,0.05,12406.66,9141.75,3264.91,Net Banking
+ORD00042,2024-10-03,C0169,West,Mumbai,Electronics,Smartphone,1,24440.59,0.0,24440.59,20530.1,3910.49,Net Banking
+ORD00043,2024-09-12,C0222,East,Bhubaneswar,Stationery,Pen Set,2,256.12,0.15,435.4,307.34,128.06,UPI
+ORD00044,2024-05-09,C0205,North,Delhi,Stationery,Pen Set,3,267.96,0.1,723.49,482.33,241.16,UPI
+ORD00045,2024-01-25,C0115,South,Bengaluru,Furniture,Office Chair,3,6719.72,0.2,16127.33,15724.14,403.19,Credit Card
+ORD00046,2024-12-20,C0064,West,Mumbai,Furniture,Desk,2,9452.78,0.15,16069.73,15124.45,945.28,UPI
+ORD00047,2024-06-11,C0167,West,Ahmedabad,Electronics,Smartphone,1,22546.24,0.0,22546.24,18938.84,3607.4,Cash
+ORD00048,2024-11-21,C0105,North,Delhi,Furniture,Office Chair,3,6839.12,0.05,19491.49,16003.54,3487.95,Net Banking
+ORD00049,2024-09-04,C0043,West,Mumbai,Stationery,Pen Set,2,266.17,0.0,532.34,319.4,212.94,Net Banking
+ORD00050,2024-10-11,C0074,North,Chandigarh,Furniture,Desk,4,9442.09,0.15,32103.11,30214.69,1888.42,Net Banking
+ORD00051,2024-10-04,C0049,Central,Nagpur,Fashion,Running Shoes,1,3076.38,0.05,2922.56,2153.47,769.09,Debit Card
+ORD00052,2024-03-12,C0016,South,Bengaluru,Home Appliances,Coffee Maker,2,4184.27,0.2,6694.83,6360.09,334.74,Debit Card
+ORD00053,2024-05-12,C0129,North,Delhi,Home Appliances,Coffee Maker,3,3975.29,0.15,10136.99,9063.66,1073.33,Cash
+ORD00054,2024-06-19,C0218,South,Bengaluru,Fashion,Backpack,1,1811.18,0.0,1811.18,1231.6,579.58,Credit Card
+ORD00055,2024-06-30,C0104,North,Jaipur,Electronics,Smartphone,4,23728.01,0.05,90166.44,79726.11,10440.33,UPI
+ORD00056,2024-01-16,C0011,Central,Bhopal,Home Appliances,Coffee Maker,2,3857.2,0.2,6171.52,5862.94,308.58,Cash
+ORD00057,2024-07-18,C0134,North,Chandigarh,Home Appliances,Coffee Maker,4,3970.5,0.2,12705.6,12070.32,635.28,Debit Card
+ORD00058,2024-02-26,C0068,East,Kolkata,Stationery,Notebook,4,118.56,0.05,450.53,308.26,142.27,Net Banking
+ORD00059,2024-09-28,C0081,South,Hyderabad,Furniture,Desk,2,8932.87,0.15,15185.88,14292.59,893.29,UPI
+ORD00060,2024-09-06,C0026,North,Chandigarh,Home Appliances,Coffee Maker,4,3868.15,0.2,12378.08,11759.18,618.9,UPI
+ORD00061,2024-12-02,C0034,Central,Bhopal,Fashion,Backpack,4,1767.07,0.1,6361.45,4806.43,1555.02,Debit Card
+ORD00062,2024-09-28,C0041,North,Delhi,Stationery,Notebook,4,109.23,0.1,393.23,284.0,109.23,Net Banking
+ORD00063,2024-05-13,C0207,Central,Nagpur,Furniture,Desk,1,9590.56,0.2,7672.45,7672.45,0.0,Cash
+ORD00064,2024-12-19,C0239,North,Jaipur,Fashion,Backpack,3,1755.03,0.1,4738.58,3580.26,1158.32,UPI
+ORD00065,2024-05-29,C0191,South,Chennai,Electronics,Smartphone,4,24702.08,0.0,98808.32,82998.99,15809.33,Cash
+ORD00066,2024-04-28,C0054,South,Chennai,Furniture,Desk,1,9616.16,0.2,7692.93,7692.93,0.0,Debit Card
+ORD00067,2024-11-26,C0126,South,Hyderabad,Furniture,Desk,2,9628.05,0.2,15404.88,15404.88,0.0,
+ORD00068,2024-05-15,C0012,North,Delhi,Stationery,Pen Set,4,253.68,0.1,913.25,608.83,304.42,UPI
+ORD00069,2024-01-28,C0190,East,Kolkata,Furniture,Desk,2,9444.5,0.05,17944.55,15111.2,2833.35,Net Banking
+ORD00070,2024-06-20,C0003,Central,Nagpur,Stationery,Pen Set,4,257.15,0.2,822.88,617.16,205.72,UPI
+ORD00071,2024-10-17,C0010,North,Jaipur,Electronics,Headphones,4,2296.38,0.2,7348.42,6613.57,734.85,Debit Card
+ORD00072,2024-03-10,C0033,Central,Nagpur,Electronics,Headphones,2,2159.86,0.15,3671.76,3110.2,561.56,UPI
+ORD00073,2024-06-17,C0054,East,Bhubaneswar,Electronics,Laptop,2,51088.46,0.1,91959.23,87872.15,4087.08,Credit Card
+ORD00074,2024-02-17,C0250,North,Chandigarh,Fashion,Backpack,4,1772.57,0.15,6026.74,4821.39,1205.35,Cash
+ORD00075,2024-09-07,C0226,South,Bengaluru,Electronics,Headphones,2,2260.89,0.05,4295.69,3255.68,1040.01,Net Banking
+ORD00076,2024-06-22,C0206,North,Delhi,Stationery,Notebook,1,126.29,0.15,107.35,82.09,25.26,Credit Card
+ORD00077,2024-04-30,C0224,East,Kolkata,Electronics,Smartphone,2,23643.19,0.15,40193.42,39720.56,472.86,UPI
+ORD00078,2024-03-23,C0090,West,Mumbai,Furniture,Office Chair,3,6874.75,0.15,17530.61,16086.92,1443.69,Debit Card
+ORD00079,2024-07-25,C0103,South,Bengaluru,Electronics,Laptop,4,53732.74,0.05,204184.41,184840.63,19343.78,Debit Card
+ORD00080,2024-09-01,C0165,East,Kolkata,Furniture,Desk,2,8751.28,0.1,15752.3,14002.05,1750.25,Cash
+ORD00081,2024-12-09,C0241,West,,Fashion,Backpack,3,1750.71,0.1,4726.92,3571.45,1155.47,UPI
+ORD00082,2024-06-08,C0247,North,Chandigarh,Electronics,Headphones,1,2021.33,0.2,1617.06,1455.36,161.7,Debit Card
+ORD00083,2024-02-28,C0089,North,Delhi,Home Appliances,Coffee Maker,3,3968.68,0.15,10120.13,9048.59,1071.54,
+ORD00084,2024-10-30,C0099,West,Ahmedabad,Fashion,Backpack,1,1787.33,0.0,1787.33,1215.38,571.95,Cash
+ORD00085,2024-08-17,C0001,South,Chennai,Electronics,Laptop,4,51553.99,0.15,175283.57,177345.73,-2062.16,Cash
+ORD00086,2024-09-12,C0111,Central,Nagpur,Furniture,Office Chair,2,6554.67,0.1,11798.41,10225.29,1573.12,UPI
+ORD00087,2024-02-05,C0185,East,Patna,Stationery,Notebook,3,124.41,0.0,373.23,242.6,130.63,Debit Card
+ORD00088,2024-04-24,C0104,Central,Indore,Stationery,Pen Set,2,241.46,0.1,434.63,289.75,144.88,Debit Card
+ORD00089,2024-10-07,C0171,Central,Bhopal,Furniture,Office Chair,2,6932.93,0.15,11785.98,10815.37,970.61,Net Banking
+ORD00090,2024-10-30,C0104,South,Hyderabad,Home Appliances,Coffee Maker,1,4068.21,0.1,3661.39,3091.84,569.55,Cash
+ORD00091,2024-06-07,C0111,North,Chandigarh,Furniture,Desk,1,9495.46,0.05,9020.69,7596.37,1424.32,Cash
+ORD00092,2024-10-20,C0114,Central,Nagpur,Stationery,Notebook,2,122.95,0.15,209.01,159.84,49.17,Net Banking
+ORD00093,2024-11-03,C0169,South,Hyderabad,Fashion,Running Shoes,2,3198.65,0.05,6077.43,4478.11,1599.32,UPI
+ORD00094,2024-05-21,C0024,East,Patna,Home Appliances,Coffee Maker,4,4069.77,0.1,14651.17,12372.1,2279.07,Credit Card
+ORD00095,2024-11-23,C0007,East,Kolkata,Furniture,Office Chair,2,6427.89,0.05,12212.99,10027.51,2185.48,UPI
+ORD00096,2024-04-15,C0117,South,Chennai,Home Appliances,Coffee Maker,2,4198.4,0.0,8396.8,6381.57,2015.23,Net Banking
+ORD00097,2024-03-28,C0103,Central,Bhopal,Stationery,Pen Set,3,241.06,0.15,614.7,433.91,180.79,Credit Card
+ORD00098,2024-09-06,C0200,South,Hyderabad,Electronics,Laptop,4,51824.95,0.0,207299.8,178277.83,29021.97,Net Banking
+ORD00099,2024-08-20,C0013,South,Bengaluru,Fashion,Backpack,1,1656.31,0.15,1407.86,1126.29,281.57,Cash
+ORD00100,2024-02-21,C0206,South,Bengaluru,Fashion,Running Shoes,2,3032.38,0.05,5761.52,4245.33,1516.19,Net Banking
+ORD00101,2024-10-30,C0244,Central,Nagpur,Home Appliances,Coffee Maker,4,4309.68,0.1,15514.85,13101.43,2413.42,Net Banking
+ORD00102,2024-03-13,C0213,Central,Nagpur,Fashion,Backpack,3,1817.8,0.15,4635.39,3708.31,927.08,Cash
+ORD00103,2024-10-20,C0067,West,Mumbai,Fashion,Running Shoes,1,3072.3,0.15,2611.45,2150.61,460.84,Credit Card
+ORD00104,2024-01-03,C0071,East,Patna,Fashion,Running Shoes,4,3074.61,0.05,11683.52,8608.91,3074.61,Net Banking
+ORD00105,2024-10-17,C0070,North,Jaipur,Furniture,Desk,4,9519.38,0.05,36173.64,30462.02,5711.62,Debit Card
+ORD00106,2024-10-14,C0039,East,Patna,Electronics,Smartphone,3,24460.94,0.05,69713.68,61641.57,8072.11,Credit Card
+ORD00107,2024-10-11,C0017,West,Ahmedabad,Electronics,Headphones,2,2221.42,0.05,4220.7,3198.84,1021.86,Net Banking
+ORD00108,2024-08-30,C0107,West,Pune,Fashion,Backpack,1,1809.96,0.15,1538.47,1230.77,307.7,UPI
+ORD00109,2024-06-21,C0243,South,Chennai,Stationery,Pen Set,4,257.06,0.2,822.59,616.94,205.65,UPI
+ORD00110,2024-09-14,C0242,Central,Indore,Fashion,Running Shoes,1,3018.57,0.0,3018.57,2113.0,905.57,Debit Card
+ORD00111,2024-04-11,C0192,East,Bhubaneswar,Stationery,Pen Set,3,258.77,0.2,621.05,465.79,155.26,Cash
+ORD00112,2024-10-11,C0070,Central,Bhopal,Fashion,Running Shoes,3,3333.03,0.05,9499.14,6999.36,2499.78,Net Banking
+ORD00113,2024-07-21,C0172,West,Mumbai,Stationery,Pen Set,1,233.73,0.1,210.36,140.24,70.12,Net Banking
+ORD00114,2024-06-16,C0137,South,Chennai,Electronics,Headphones,3,2207.63,0.2,5298.31,4768.48,529.83,UPI
+ORD00115,2024-07-03,C0022,West,Ahmedabad,Home Appliances,Coffee Maker,2,4357.95,0.0,8715.9,6624.08,2091.82,Net Banking
+ORD00116,2024-07-26,C0067,South,Chennai,Electronics,Headphones,4,2239.75,0.0,8959.0,6450.48,2508.52,Net Banking
+ORD00117,2024-01-14,C0087,East,Kolkata,Fashion,Running Shoes,4,3099.97,0.1,11159.89,8679.92,2479.97,Net Banking
+ORD00118,2024-02-21,C0121,East,Bhubaneswar,Furniture,Desk,4,9503.81,0.0,38015.24,30412.19,7603.05,UPI
+ORD00119,2024-03-30,C0167,Central,Bhopal,Stationery,Notebook,1,115.74,0.05,109.95,75.23,34.72,UPI
+ORD00120,2024-02-11,C0215,North,Delhi,Furniture,Office Chair,4,7287.6,0.05,27692.88,22737.31,4955.57,UPI
+ORD00121,2024-06-09,C0122,Central,Bhopal,Furniture,Office Chair,4,7070.38,0.05,26867.44,22059.59,4807.85,UPI
+ORD00122,2024-08-31,C0197,Central,Bhopal,Fashion,Running Shoes,4,3096.86,0.1,11148.7,8671.21,2477.49,Debit Card
+ORD00123,2024-08-26,C0200,South,Hyderabad,Home Appliances,Coffee Maker,1,4191.79,0.0,4191.79,3185.76,1006.03,Credit Card
+ORD00124,2024-06-20,C0238,East,Kolkata,Home Appliances,Coffee Maker,2,4163.51,0.0,8327.02,6328.54,1998.48,Debit Card
+ORD00125,2024-11-08,C0242,Central,Nagpur,Stationery,Pen Set,2,255.56,0.15,434.45,306.67,127.78,Credit Card
+ORD00126,2024-07-25,C0179,North,Jaipur,Furniture,Office Chair,1,6976.12,0.0,6976.12,5441.37,1534.75,Debit Card
+ORD00127,2024-01-29,C0089,Central,Bhopal,Home Appliances,Coffee Maker,4,4148.9,0.0,16595.6,12612.66,3982.94,
+ORD00128,2024-10-06,C0130,West,Ahmedabad,Stationery,Notebook,1,112.51,0.0,112.51,73.13,39.38,Debit Card
+ORD00129,2024-07-28,C0111,North,Chandigarh,Fashion,Running Shoes,2,3137.71,0.0,6275.42,4392.79,1882.63,Debit Card
+ORD00130,2024-08-19,C0046,West,Ahmedabad,Electronics,Headphones,1,2101.45,0.15,1786.23,1513.04,273.19,Cash
+ORD00131,2024-07-25,C0120,East,Patna,Fashion,Backpack,4,1908.93,0.15,6490.36,5192.29,1298.07,Net Banking
+ORD00132,2024-07-21,C0213,Central,Indore,Stationery,Notebook,3,125.71,0.05,358.27,245.13,113.14,UPI
+ORD00133,2024-02-03,C0146,East,Bhubaneswar,Furniture,Office Chair,1,7121.45,0.15,6053.23,5554.73,498.5,Cash
+ORD00134,2024-07-23,C0218,West,Pune,Electronics,Laptop,4,52021.94,0.15,176874.6,178955.47,-2080.87,Debit Card
+ORD00135,2024-10-17,C0205,South,Chennai,Furniture,Office Chair,4,6539.75,0.1,23543.1,20404.02,3139.08,Debit Card
+ORD00136,2024-04-20,C0143,East,Bhubaneswar,Home Appliances,Coffee Maker,1,4156.97,0.1,3741.27,3159.3,581.97,UPI
+ORD00137,2024-08-08,C0185,Central,Bhopal,Electronics,Smartphone,4,22905.77,0.05,87041.93,76963.39,10078.54,Net Banking
+ORD00138,2024-01-12,C0166,West,Ahmedabad,Furniture,Office Chair,3,6787.82,0.15,17308.94,15883.5,1425.44,Net Banking
+ORD00139,2024-05-06,C0057,West,Mumbai,Electronics,Smartphone,4,25509.95,0.1,91835.82,85713.43,6122.39,Net Banking
+ORD00140,2024-06-08,C0122,South,Chennai,Home Appliances,Coffee Maker,1,4228.32,0.1,3805.49,3213.52,591.97,Cash
+ORD00141,2024-12-24,C0085,Central,Indore,Stationery,Pen Set,2,252.18,0.2,403.49,302.62,100.87,Debit Card
+ORD00142,2024-03-19,C0060,West,Pune,Furniture,Desk,1,9514.7,0.1,8563.23,7611.76,951.47,UPI
+ORD00143,2024-04-10,C0244,South,Chennai,Electronics,Smartphone,2,23090.76,0.2,36945.22,38792.48,-1847.26,Credit Card
+ORD00144,2024-05-29,C0186,South,Bengaluru,Fashion,Running Shoes,3,3183.08,0.1,8594.32,6684.47,1909.85,Cash
+ORD00145,2024-12-28,C0214,Central,Nagpur,Furniture,Desk,3,9084.27,0.0,27252.81,21802.25,5450.56,Credit Card
+ORD00146,2024-11-07,C0078,East,Kolkata,Stationery,Notebook,1,122.15,0.05,116.04,79.4,36.64,UPI
+ORD00147,2024-01-13,C0250,Central,Bhopal,Furniture,Desk,2,8905.92,0.0,17811.84,14249.47,3562.37,UPI
+ORD00148,2024-03-26,C0027,Central,Indore,Electronics,Headphones,3,2190.55,0.15,5585.9,4731.59,854.31,UPI
+ORD00149,2024-10-26,C0113,Central,,Fashion,Running Shoes,1,3318.63,0.15,2820.84,2323.04,497.8,Debit Card
+ORD00150,2024-01-22,C0030,South,Bengaluru,Furniture,Desk,3,9841.09,0.15,25094.78,23618.62,1476.16,UPI
+ORD00151,2024-11-08,C0162,West,Pune,Electronics,Smartphone,4,23290.16,0.2,74528.51,78254.94,-3726.43,UPI
+ORD00152,2024-04-12,C0022,South,Bengaluru,Home Appliances,Coffee Maker,2,3944.49,0.1,7100.08,5995.62,1104.46,Credit Card
+ORD00153,2024-11-30,C0153,North,Jaipur,Stationery,Pen Set,3,253.32,0.2,607.97,455.98,151.99,Cash
+ORD00154,2024-04-17,C0233,South,Hyderabad,Stationery,Pen Set,2,261.26,0.15,444.14,313.51,130.63,Net Banking
+ORD00155,2024-06-07,C0146,East,Patna,Stationery,Pen Set,4,248.84,0.1,895.82,597.22,298.6,Cash
+ORD00156,2024-08-29,C0161,North,Jaipur,Electronics,Smartphone,3,22954.87,0.05,65421.38,57846.27,7575.11,Credit Card
+ORD00157,2024-02-16,C0062,East,Patna,Electronics,Smartphone,1,24182.47,0.05,22973.35,20313.27,2660.08,Credit Card
+ORD00158,2024-07-22,C0105,Central,Bhopal,Electronics,Headphones,2,2184.44,0.0,4368.88,3145.59,1223.29,Net Banking
+ORD00159,2024-07-03,C0060,Central,Indore,Furniture,Desk,1,9584.08,0.0,9584.08,7667.26,1916.82,Debit Card
+ORD00160,2024-10-13,C0176,East,Patna,Fashion,Running Shoes,4,3143.56,0.0,12574.24,8801.97,3772.27,Credit Card
+ORD00161,2024-12-29,C0109,East,Patna,Home Appliances,Coffee Maker,4,4144.69,0.05,15749.82,12599.86,3149.96,UPI
+ORD00162,2024-08-30,C0212,Central,Bhopal,Electronics,Headphones,1,2169.05,0.1,1952.15,1561.72,390.43,Credit Card
+ORD00163,2024-05-29,C0153,North,Delhi,Electronics,Headphones,1,2221.04,0.1,1998.94,1599.15,399.79,Cash
+ORD00164,2024-05-28,C0177,East,,Electronics,Smartphone,3,23042.88,0.15,58759.34,58068.06,691.28,Debit Card
+ORD00165,2024-06-01,C0127,West,Pune,Fashion,Backpack,2,1890.58,0.2,3024.93,2571.19,453.74,Net Banking
+ORD00166,2024-10-24,C0189,North,Jaipur,Electronics,Laptop,1,49885.02,0.15,42402.27,42901.12,-498.85,Debit Card
+ORD00167,2024-04-27,C0059,Central,Indore,Electronics,Laptop,2,48611.44,0.0,97222.88,83611.68,13611.2,Cash
+ORD00168,2024-03-01,C0011,Central,Bhopal,Furniture,Desk,2,9509.68,0.2,15215.49,15215.49,0.0,Credit Card
+ORD00169,2024-05-02,C0047,West,Ahmedabad,Fashion,Running Shoes,3,3186.83,0.1,8604.44,6692.34,1912.1,Cash
+ORD00170,2024-01-09,C0121,West,Ahmedabad,Fashion,Running Shoes,2,3335.99,0.0,6671.98,4670.39,2001.59,Debit Card
+ORD00171,2024-02-08,C0220,West,Pune,Stationery,Notebook,3,121.66,0.0,364.98,237.24,127.74,Credit Card
+ORD00172,2024-02-02,C0170,East,Bhubaneswar,Fashion,Running Shoes,3,3374.88,0.1,9112.18,7087.25,2024.93,Net Banking
+ORD00173,2024-10-08,C0081,Central,Bhopal,Fashion,Running Shoes,2,3157.46,0.0,6314.92,4420.44,1894.48,Debit Card
+ORD00174,2024-09-20,C0212,East,Kolkata,Stationery,Pen Set,1,243.41,0.2,194.73,146.05,48.68,UPI
+ORD00175,2024-09-11,C0049,Central,Indore,Stationery,Pen Set,4,247.15,0.0,988.6,593.16,395.44,Cash
+ORD00176,2024-06-17,C0195,East,Patna,Fashion,Running Shoes,4,3359.88,0.15,11423.59,9407.66,2015.93,UPI
+ORD00177,2024-09-18,C0238,South,Chennai,Fashion,Backpack,2,1778.84,0.05,3379.8,2419.22,960.58,Debit Card
+ORD00178,2024-02-28,C0008,West,Ahmedabad,Fashion,Running Shoes,3,3413.37,0.0,10240.11,7168.08,3072.03,Cash
+ORD00179,2024-11-24,C0142,South,Hyderabad,Electronics,Headphones,4,2335.03,0.1,8406.11,6724.89,1681.22,UPI
+ORD00180,2024-07-01,C0216,Central,Indore,Electronics,Smartphone,2,23921.63,0.05,45451.1,40188.34,5262.76,UPI
+ORD00181,2024-12-08,C0239,West,Mumbai,Electronics,Headphones,3,2228.14,0.15,5681.76,4812.78,868.98,Debit Card
+ORD00182,2024-02-25,C0214,Central,Nagpur,Furniture,Desk,2,10556.97,0.15,17946.85,16891.15,1055.7,Net Banking
+ORD00183,2024-06-30,C0038,West,Mumbai,Fashion,Running Shoes,3,3120.79,0.2,7489.9,6553.66,936.24,Net Banking
+ORD00184,2024-09-11,C0222,South,Hyderabad,Fashion,Backpack,3,1861.05,0.05,5303.99,3796.54,1507.45,UPI
+ORD00185,2024-06-29,C0069,East,Bhubaneswar,Stationery,Notebook,3,117.94,0.2,283.06,229.98,53.08,UPI
+ORD00186,2024-06-11,C0149,East,Patna,Furniture,Desk,4,9802.11,0.2,31366.75,31366.75,0.0,Net Banking
+ORD00187,2024-03-01,C0089,South,Chennai,Fashion,Backpack,2,1817.55,0.15,3089.84,2471.87,617.97,Debit Card
+ORD00188,2024-05-19,C0239,Central,Nagpur,Stationery,Pen Set,2,250.12,0.15,425.2,300.14,125.06,Debit Card
+ORD00189,2024-03-28,C0099,South,Hyderabad,Furniture,Office Chair,2,6901.14,0.2,11041.82,10765.78,276.04,Credit Card
+ORD00190,2024-04-20,C0181,West,Mumbai,Stationery,Notebook,1,111.86,0.15,95.08,72.71,22.37,Net Banking
+ORD00191,2024-09-06,C0247,West,Ahmedabad,Electronics,Headphones,1,2124.38,0.15,1805.72,1529.55,276.17,UPI
+ORD00192,2024-08-18,C0223,South,Hyderabad,Home Appliances,Coffee Maker,4,3893.03,0.1,14014.91,11834.81,2180.1,UPI
+ORD00193,2024-08-09,C0004,West,Mumbai,Fashion,Backpack,2,1805.29,0.15,3068.99,2455.19,613.8,Credit Card
+ORD00194,2024-05-12,C0121,West,Ahmedabad,Electronics,Headphones,4,2146.6,0.0,8586.4,6182.21,2404.19,Debit Card
+ORD00195,2024-12-16,C0219,East,Patna,Stationery,Pen Set,2,238.26,0.0,476.52,285.91,190.61,Debit Card
+ORD00196,2024-02-01,C0224,Central,Indore,Stationery,Notebook,1,118.29,0.15,100.55,76.89,23.66,Cash
+ORD00197,2024-05-05,C0162,North,Jaipur,Electronics,Smartphone,1,23960.87,0.05,22762.83,20127.13,2635.7,Debit Card
+ORD00198,2024-02-13,C0026,South,Hyderabad,Electronics,Smartphone,2,24234.25,0.15,41198.22,40713.54,484.68,UPI
+ORD00199,2024-05-03,C0012,West,Mumbai,Furniture,Desk,1,9740.82,0.0,9740.82,7792.66,1948.16,Debit Card
+ORD00200,2024-12-17,C0111,North,Chandigarh,Stationery,Notebook,2,120.26,0.1,216.47,156.34,60.13,Credit Card
+ORD00201,2024-05-13,C0175,South,Hyderabad,Stationery,Pen Set,3,232.86,0.2,558.86,419.15,139.71,Credit Card
+ORD00202,2024-11-27,C0223,South,Bengaluru,Electronics,Smartphone,2,23989.65,0.2,38383.44,40302.61,-1919.17,Net Banking
+ORD00203,2024-06-29,C0234,Central,Nagpur,Furniture,Office Chair,1,6775.39,0.15,5759.08,5284.8,474.28,Cash
+ORD00204,2024-09-12,C0118,South,Bengaluru,Fashion,Running Shoes,2,3196.87,0.1,5754.37,4475.62,1278.75,Debit Card
+ORD00205,2024-06-15,C0041,North,Chandigarh,Furniture,Desk,4,9815.09,0.2,31408.29,31408.29,0.0,UPI
+ORD00206,2024-04-07,C0164,West,Pune,Home Appliances,Coffee Maker,4,3940.56,0.1,14186.02,11979.3,2206.72,Net Banking
+ORD00207,2024-10-05,C0099,East,Bhubaneswar,Furniture,Desk,2,9136.47,0.05,17359.29,14618.35,2740.94,Net Banking
+ORD00208,2024-12-19,C0092,North,Delhi,Stationery,Pen Set,4,252.53,0.2,808.1,606.07,202.03,Cash
+ORD00209,2024-04-06,C0213,East,Patna,Furniture,Desk,4,9356.58,0.0,37426.32,29941.06,7485.26,Net Banking
+ORD00210,2024-10-11,C0234,East,Kolkata,Home Appliances,Coffee Maker,2,3741.01,0.0,7482.02,5686.34,1795.68,Cash
+ORD00211,2024-04-05,C0206,West,Pune,Furniture,Office Chair,4,6601.74,0.2,21125.57,20597.43,528.14,Debit Card
+ORD00212,2024-09-18,C0065,South,Hyderabad,Furniture,Office Chair,4,6667.26,0.2,21335.23,20801.85,533.38,Credit Card
+ORD00213,2024-10-14,C0202,North,Jaipur,Electronics,Laptop,3,52070.22,0.1,140589.59,134341.17,6248.42,Net Banking
+ORD00214,2024-06-13,C0024,North,Jaipur,Stationery,Notebook,1,118.69,0.05,112.76,77.15,35.61,Debit Card
+ORD00215,2024-09-25,C0052,East,Patna,Stationery,Pen Set,1,244.08,0.05,231.88,146.45,85.43,Credit Card
+ORD00216,2024-04-09,C0234,Central,Indore,Fashion,Backpack,4,1745.67,0.2,5586.14,4748.22,837.92,Debit Card
+ORD00217,2024-01-29,C0192,South,Chennai,Fashion,Running Shoes,3,3028.01,0.1,8175.63,6358.82,1816.81,Debit Card
+ORD00218,2024-02-05,C0194,North,Chandigarh,Electronics,Smartphone,2,24327.34,0.05,46221.95,40869.93,5352.02,Credit Card
+ORD00219,2024-06-12,C0203,West,Ahmedabad,Stationery,Notebook,1,119.38,0.0,119.38,77.6,41.78,Net Banking
+ORD00220,2024-11-25,C0117,North,Chandigarh,Fashion,Backpack,4,1900.06,0.0,7600.24,5168.16,2432.08,Debit Card
+ORD00221,2024-02-16,C0028,East,Patna,Stationery,Pen Set,3,268.03,0.1,723.68,482.45,241.23,Credit Card
+ORD00222,2024-06-15,C0084,West,Mumbai,Home Appliances,Coffee Maker,4,4067.65,0.2,13016.48,12365.66,650.82,Cash
+ORD00223,2024-09-13,C0233,South,Hyderabad,Electronics,Smartphone,3,24058.73,0.15,61349.76,60628.0,721.76,Debit Card
+ORD00224,2024-03-14,C0243,West,Mumbai,Electronics,Headphones,1,2117.13,0.0,2117.13,1524.33,592.8,UPI
+ORD00225,2024-09-20,C0061,East,Bhubaneswar,Electronics,Smartphone,3,24333.51,0.0,73000.53,61320.45,11680.08,Cash
+ORD00226,2024-04-21,C0172,South,Chennai,Fashion,Running Shoes,1,3262.23,0.1,2936.01,2283.56,652.45,Cash
+ORD00227,2024-10-22,C0168,West,Ahmedabad,Electronics,Headphones,1,2276.03,0.15,1934.63,1638.74,295.89,UPI
+ORD00228,2024-07-30,C0009,West,Ahmedabad,Stationery,Pen Set,1,260.13,0.1,234.12,156.08,78.04,Debit Card
+ORD00229,2024-07-18,C0219,South,Chennai,Fashion,Running Shoes,3,3092.15,0.05,8812.63,6493.52,2319.11,Debit Card
+ORD00230,2024-03-05,C0231,North,Jaipur,Stationery,Notebook,4,122.22,0.2,391.1,317.77,73.33,Debit Card
+ORD00231,2024-06-18,C0248,North,Chandigarh,Furniture,Desk,3,8874.63,0.05,25292.7,21299.11,3993.59,UPI
+ORD00232,2024-11-08,C0249,West,Mumbai,Furniture,Office Chair,1,6724.34,0.2,5379.47,5244.99,134.48,UPI
+ORD00233,2024-01-08,C0202,North,Chandigarh,Furniture,Office Chair,1,6828.38,0.05,6486.96,5326.14,1160.82,Cash
+ORD00234,2024-10-03,C0151,South,Bengaluru,Fashion,Backpack,4,1764.0,0.05,6703.2,4798.08,1905.12,Credit Card
+ORD00235,2024-06-28,C0001,South,Chennai,Electronics,Headphones,2,2344.93,0.2,3751.89,3376.7,375.19,Debit Card
+ORD00236,2024-09-19,C0205,South,Bengaluru,Fashion,Backpack,3,1789.31,0.1,4831.14,3650.19,1180.95,Credit Card
+ORD00237,2024-08-30,C0004,North,Jaipur,Electronics,Laptop,2,51577.27,0.05,97996.81,88712.9,9283.91,Debit Card
+ORD00238,2024-06-06,C0045,South,Hyderabad,Stationery,Notebook,3,120.32,0.0,360.96,234.62,126.34,Debit Card
+ORD00239,2024-04-22,C0030,North,Delhi,Stationery,Pen Set,2,253.92,0.2,406.27,304.7,101.57,UPI
+ORD00240,2024-08-16,C0152,West,Pune,Stationery,Notebook,1,124.89,0.2,99.91,81.18,18.73,UPI
+ORD00241,2024-02-21,C0012,West,Ahmedabad,Furniture,Office Chair,4,6873.69,0.2,21995.81,21445.91,549.9,Cash
+ORD00242,2024-08-01,C0123,East,Bhubaneswar,Electronics,Laptop,4,53072.98,0.0,212291.92,182571.05,29720.87,Net Banking
+ORD00243,2024-02-04,C0183,West,Ahmedabad,Electronics,Smartphone,4,23926.18,0.15,81349.01,80391.96,957.05,Net Banking
+ORD00244,2024-08-25,C0038,North,Delhi,Stationery,Notebook,1,123.95,0.2,99.16,80.57,18.59,UPI
+ORD00245,2024-08-17,C0141,South,Chennai,Home Appliances,Coffee Maker,2,4130.37,0.2,6608.59,6278.16,330.43,Debit Card
+ORD00246,2024-01-31,C0117,West,Ahmedabad,Fashion,Backpack,1,1855.84,0.1,1670.26,1261.97,408.29,Cash
+ORD00247,2024-10-03,C0219,Central,Indore,Electronics,Smartphone,4,25008.26,0.0,100033.04,84027.75,16005.29,Cash
+ORD00248,2024-05-31,C0106,South,Chennai,Fashion,Running Shoes,3,3232.41,0.05,9212.37,6788.06,2424.31,Debit Card
+ORD00249,2024-10-14,C0081,West,Pune,Stationery,Pen Set,3,252.94,0.0,758.82,455.29,303.53,Net Banking
+ORD00250,2024-01-16,C0245,East,Patna,Furniture,Desk,3,8525.58,0.1,23019.07,20461.39,2557.68,Credit Card
+ORD00251,2024-03-06,C0024,West,Mumbai,Electronics,Smartphone,1,20935.33,0.0,20935.33,17585.68,3349.65,Net Banking
+ORD00252,2024-06-29,C0143,North,Jaipur,Stationery,Notebook,4,112.76,0.05,428.49,293.18,135.31,UPI
+ORD00253,2024-03-09,C0172,Central,Nagpur,Fashion,Backpack,4,1830.08,0.1,6588.29,4977.82,1610.47,UPI
+ORD00254,2024-04-30,C0248,West,Pune,Stationery,Pen Set,1,239.83,0.0,239.83,143.9,95.93,Debit Card
+ORD00255,2024-08-29,C0148,Central,Indore,Stationery,Notebook,3,125.76,0.0,377.28,245.23,132.05,Cash
+ORD00256,2024-02-22,C0217,South,Bengaluru,Fashion,Running Shoes,1,3145.79,0.05,2988.5,2202.05,786.45,UPI
+ORD00257,2024-09-04,C0196,East,Patna,Stationery,Notebook,3,119.99,0.0,359.97,233.98,125.99,Debit Card
+ORD00258,2024-02-07,C0250,Central,Bhopal,Stationery,Pen Set,3,253.57,0.2,608.57,456.43,152.14,Cash
+ORD00259,2024-03-04,C0156,Central,Nagpur,Fashion,Backpack,4,1808.25,0.0,7233.0,4918.44,2314.56,Debit Card
+ORD00260,2024-08-02,C0236,North,Delhi,Furniture,Desk,1,9166.72,0.1,8250.05,7333.38,916.67,Debit Card
+ORD00261,2024-10-16,C0145,East,Kolkata,Electronics,Headphones,2,2197.26,0.05,4174.79,3164.05,1010.74,Net Banking
+ORD00262,2024-03-03,C0192,North,Delhi,Electronics,Laptop,3,49516.17,0.0,148548.51,127751.72,20796.79,Cash
+ORD00263,2024-04-19,C0088,South,Chennai,Stationery,Pen Set,2,243.51,0.15,413.97,292.21,121.76,Credit Card
+ORD00264,2024-12-03,C0153,East,Bhubaneswar,Stationery,Notebook,2,123.88,0.2,198.21,161.04,37.17,UPI
+ORD00265,2024-12-27,C0013,North,Delhi,Electronics,Headphones,4,2178.22,0.2,6970.3,6273.27,697.03,UPI
+ORD00266,2024-07-31,C0156,East,Bhubaneswar,Stationery,Pen Set,1,249.07,0.15,211.71,149.44,62.27,Net Banking
+ORD00267,2024-06-12,C0030,West,Pune,Furniture,Office Chair,2,6946.8,0.2,11114.88,10837.01,277.87,Debit Card
+ORD00268,2024-05-06,C0125,West,Mumbai,Furniture,Desk,2,9167.6,0.2,14668.16,14668.16,0.0,Cash
+ORD00269,2024-08-11,C0154,East,Kolkata,Furniture,Office Chair,2,7062.91,0.15,12006.95,11018.14,988.81,UPI
+ORD00270,2024-08-03,C0197,North,Delhi,Furniture,Desk,3,9362.9,0.05,26684.26,22470.96,4213.3,Credit Card
+ORD00271,2024-04-17,C0002,East,Bhubaneswar,Stationery,Notebook,3,121.86,0.0,365.58,237.63,127.95,Net Banking
+ORD00272,2024-01-09,C0137,West,Mumbai,Electronics,Headphones,3,2235.68,0.15,5700.98,4829.07,871.91,Credit Card
+ORD00273,2024-02-25,C0102,Central,Nagpur,Stationery,Notebook,3,120.96,0.0,362.88,235.87,127.01,UPI
+ORD00274,2024-12-15,C0221,West,Mumbai,Fashion,Running Shoes,2,3282.39,0.0,6564.78,4595.35,1969.43,Debit Card
+ORD00275,2024-06-01,C0182,Central,Indore,Home Appliances,Coffee Maker,4,4190.69,0.15,14248.35,12739.7,1508.65,Net Banking
+ORD00276,2024-06-25,C0248,East,Kolkata,Stationery,Pen Set,4,237.71,0.0,950.84,570.5,380.34,Debit Card
+ORD00277,2024-06-19,C0023,South,Hyderabad,Fashion,Running Shoes,2,3166.11,0.1,5699.0,4432.55,1266.45,Net Banking
+ORD00278,2024-10-12,C0103,North,Delhi,Stationery,Pen Set,4,245.78,0.2,786.5,589.87,196.63,Cash
+ORD00279,2024-01-24,C0057,North,Chandigarh,Furniture,Desk,1,9991.86,0.1,8992.67,7993.49,999.18,Debit Card
+ORD00280,2024-01-31,C0136,South,Bengaluru,Fashion,Backpack,2,1913.05,0.0,3826.1,2601.75,1224.35,Cash
+ORD00281,2024-04-10,C0061,South,Chennai,Stationery,Notebook,3,119.54,0.05,340.69,233.1,107.59,UPI
+ORD00282,2024-06-26,C0155,South,Chennai,Furniture,Office Chair,3,6883.95,0.05,19619.26,16108.44,3510.82,Credit Card
+ORD00283,2024-09-01,C0194,North,Delhi,Fashion,Running Shoes,1,3213.57,0.15,2731.53,2249.5,482.03,Cash
+ORD00284,2024-06-28,C0083,Central,Indore,Home Appliances,Coffee Maker,3,4118.76,0.2,9885.02,9390.77,494.25,Debit Card
+ORD00285,2024-06-10,C0114,South,Chennai,Electronics,Smartphone,2,23950.2,0.15,40715.34,40236.34,479.0,Debit Card
+ORD00286,2024-12-08,C0130,East,Patna,Electronics,Laptop,2,50672.7,0.1,91210.86,87157.04,4053.82,UPI
+ORD00287,2024-02-28,C0015,East,Bhubaneswar,Fashion,Running Shoes,3,3271.0,0.0,9813.0,6869.1,2943.9,Debit Card
+ORD00288,2024-07-27,C0153,East,Kolkata,Electronics,Smartphone,2,24002.51,0.2,38404.02,40324.22,-1920.2,Cash
+ORD00289,2024-07-16,C0245,West,Pune,Home Appliances,Coffee Maker,4,4196.16,0.2,13427.71,12756.33,671.38,UPI
+ORD00290,2024-06-21,C0155,West,Ahmedabad,Furniture,Office Chair,1,6710.79,0.1,6039.71,5234.42,805.29,Net Banking
+ORD00291,2024-10-21,C0027,Central,Bhopal,Electronics,Laptop,3,52689.49,0.15,134358.2,135938.88,-1580.68,Debit Card
+ORD00292,2024-04-07,C0064,North,Jaipur,Electronics,Headphones,3,2104.92,0.0,6314.76,4546.63,1768.13,Net Banking
+ORD00293,2024-12-14,C0041,West,Ahmedabad,Fashion,Backpack,4,1768.45,0.2,5659.04,4810.18,848.86,Debit Card
+ORD00294,2024-05-01,C0199,East,Bhubaneswar,Stationery,Pen Set,1,235.52,0.15,200.19,141.31,58.88,Debit Card
+ORD00295,2024-07-17,C0085,Central,Bhopal,Stationery,Notebook,4,115.71,0.0,462.84,300.85,161.99,UPI
+ORD00296,2024-07-09,C0065,Central,Nagpur,Stationery,Pen Set,1,250.46,0.1,225.41,150.28,75.13,Cash
+ORD00297,2024-11-06,C0170,South,Chennai,Electronics,Smartphone,4,23717.06,0.2,75894.59,79689.32,-3794.73,Credit Card
+ORD00298,2024-06-09,C0153,East,Bhubaneswar,Stationery,Pen Set,2,255.42,0.05,485.3,306.5,178.8,UPI
+ORD00299,2024-04-13,C0209,East,Patna,Stationery,Pen Set,2,252.77,0.1,454.99,303.32,151.67,Credit Card
+ORD00300,2024-01-08,C0093,Central,Bhopal,Stationery,Pen Set,3,253.59,0.2,608.62,456.46,152.16,UPI
+ORD00301,2024-05-12,C0088,East,Bhubaneswar,Electronics,Headphones,4,2037.69,0.05,7743.22,5868.55,1874.67,Net Banking
+ORD00302,2024-10-28,C0020,South,Bengaluru,Electronics,Headphones,3,2171.94,0.05,6190.03,4691.39,1498.64,Debit Card
+ORD00303,2024-01-04,C0010,North,Jaipur,Fashion,Backpack,3,1802.27,0.2,4325.45,3676.63,648.82,Debit Card
+ORD00304,2024-11-23,C0040,Central,Bhopal,Home Appliances,Coffee Maker,3,4099.34,0.15,10453.32,9346.5,1106.82,Credit Card
+ORD00305,2024-07-17,C0185,South,Hyderabad,Home Appliances,Coffee Maker,1,4270.43,0.05,4056.91,3245.53,811.38,Net Banking
+ORD00306,2024-02-21,C0249,North,Chandigarh,Stationery,Notebook,2,120.85,0.05,229.61,157.1,72.51,Net Banking
+ORD00307,2024-04-20,C0137,Central,Indore,Fashion,Running Shoes,2,3254.34,0.05,6183.25,4556.08,1627.17,Credit Card
+ORD00308,2024-07-21,C0174,East,Bhubaneswar,Furniture,Office Chair,3,6674.36,0.1,18020.77,15618.0,2402.77,Cash
+ORD00309,2024-04-25,C0129,West,Pune,Furniture,Desk,3,9827.89,0.15,25061.12,23586.94,1474.18,Cash
+ORD00310,2024-02-09,C0036,West,Mumbai,Furniture,Office Chair,4,6667.25,0.2,21335.2,20801.82,533.38,Debit Card
+ORD00311,2024-08-31,C0142,North,Jaipur,Fashion,Running Shoes,1,3275.87,0.1,2948.28,2293.11,655.17,UPI
+ORD00312,2024-09-02,C0196,Central,Bhopal,Furniture,Desk,4,9182.53,0.0,36730.12,29384.1,7346.02,Credit Card
+ORD00313,2024-02-13,C0213,East,Bhubaneswar,Fashion,Backpack,4,1844.01,0.05,7007.24,5015.71,1991.53,Net Banking
+ORD00314,2024-04-12,C0239,North,Delhi,Fashion,Running Shoes,3,3211.42,0.1,8670.83,6743.98,1926.85,UPI
+ORD00315,2024-03-30,C0096,West,Mumbai,Stationery,Pen Set,4,242.48,0.2,775.94,581.95,193.99,Credit Card
+ORD00316,2024-08-28,C0008,West,Mumbai,Stationery,Notebook,2,117.74,0.05,223.71,153.06,70.65,Debit Card
+ORD00317,2024-09-23,C0036,North,Jaipur,Stationery,Notebook,4,115.99,0.05,440.76,301.57,139.19,UPI
+ORD00318,2024-09-22,C0115,East,Bhubaneswar,Electronics,Headphones,4,2233.69,0.15,7594.55,6433.03,1161.52,Cash
+ORD00319,2024-12-08,C0056,North,Delhi,Electronics,Laptop,1,51628.6,0.1,46465.74,44400.6,2065.14,Credit Card
+ORD00320,2024-10-07,C0109,Central,Nagpur,Home Appliances,Coffee Maker,3,4115.73,0.2,9877.75,9383.86,493.89,UPI
+ORD00321,2024-04-27,C0013,East,Kolkata,Furniture,Desk,1,9042.04,0.0,9042.04,7233.63,1808.41,Credit Card
+ORD00322,2024-02-09,C0017,West,Ahmedabad,Home Appliances,Coffee Maker,2,4311.23,0.15,7329.09,6553.07,776.02,UPI
+ORD00323,2024-08-12,C0162,West,Ahmedabad,Fashion,Backpack,3,1825.9,0.0,5477.7,3724.84,1752.86,Cash
+ORD00324,2024-11-30,C0110,Central,Bhopal,Electronics,Headphones,3,2209.11,0.1,5964.6,4771.68,1192.92,UPI
+ORD00325,2024-12-21,C0107,Central,Indore,Furniture,Office Chair,2,6763.42,0.2,10821.47,10550.94,270.53,Credit Card
+ORD00326,2024-03-25,C0245,North,Jaipur,Stationery,Notebook,3,126.11,0.0,378.33,245.91,132.42,Cash
+ORD00327,2024-03-27,C0006,Central,Nagpur,Fashion,Backpack,3,1871.33,0.2,4491.19,3817.51,673.68,Net Banking
+ORD00328,2024-01-14,C0065,West,Mumbai,Stationery,Pen Set,4,244.36,0.1,879.7,586.46,293.24,UPI
+ORD00329,2024-02-21,C0188,East,Kolkata,Stationery,Notebook,2,115.5,0.05,219.45,150.15,69.3,UPI
+ORD00330,2024-07-21,C0012,Central,Nagpur,Stationery,Notebook,1,121.91,0.05,115.81,79.24,36.57,Debit Card
+ORD00331,2024-07-18,C0179,Central,Indore,Electronics,Headphones,1,2194.04,0.15,1864.93,1579.71,285.22,Net Banking
+ORD00332,2024-05-15,C0010,South,Bengaluru,Electronics,Smartphone,4,23834.62,0.15,81037.71,80084.32,953.39,Debit Card
+ORD00333,2024-04-23,C0081,South,Bengaluru,Furniture,Office Chair,3,6745.43,0.0,20236.29,15784.31,4451.98,Debit Card
+ORD00334,2024-10-29,C0065,Central,Indore,Fashion,Backpack,1,1699.65,0.15,1444.7,1155.76,288.94,UPI
+ORD00335,2024-06-16,C0222,South,Chennai,Stationery,Notebook,2,120.95,0.0,241.9,157.24,84.66,Debit Card
+ORD00336,2024-10-22,C0228,East,Kolkata,Stationery,Notebook,1,125.54,0.15,106.71,81.6,25.11,Net Banking
+ORD00337,2024-12-17,C0128,West,Pune,Stationery,Notebook,2,117.54,0.05,223.33,152.8,70.53,Net Banking
+ORD00338,2024-04-25,C0187,East,Patna,Furniture,Desk,3,9977.24,0.0,29931.72,23945.38,5986.34,Net Banking
+ORD00339,2024-03-14,C0140,North,Chandigarh,Home Appliances,Coffee Maker,3,4078.3,0.05,11623.16,9298.52,2324.64,Debit Card
+ORD00340,2024-12-13,C0170,East,Kolkata,Electronics,Smartphone,1,24363.38,0.1,21927.04,20465.24,1461.8,Debit Card
+ORD00341,2024-08-19,C0043,East,Bhubaneswar,Home Appliances,Coffee Maker,1,4115.84,0.15,3498.46,3128.04,370.42,Net Banking
+ORD00342,2024-04-16,C0158,East,Bhubaneswar,Electronics,Laptop,2,51256.83,0.1,92262.29,88161.75,4100.54,Net Banking
+ORD00343,2024-08-14,C0172,East,Patna,Electronics,Laptop,2,49190.6,0.0,98381.2,84607.83,13773.37,Net Banking
+ORD00344,2024-07-06,C0037,East,Patna,Electronics,Headphones,1,2250.3,0.0,2250.3,1620.22,630.08,Cash
+ORD00345,2024-11-26,C0061,West,Mumbai,Electronics,Headphones,1,2154.1,0.0,2154.1,1550.95,603.15,Debit Card
+ORD00346,2024-04-03,C0155,East,Bhubaneswar,Home Appliances,Coffee Maker,2,4101.22,0.0,8202.44,6233.85,1968.59,Credit Card
+ORD00347,2024-12-27,C0196,West,Pune,Stationery,Notebook,2,120.76,0.15,205.29,156.99,48.3,UPI
+ORD00348,2024-12-07,C0102,Central,Bhopal,Fashion,Backpack,3,1758.67,0.1,4748.41,3587.69,1160.72,Debit Card
+ORD00349,2024-03-06,C0189,East,Kolkata,Electronics,Smartphone,1,23943.65,0.0,23943.65,20112.67,3830.98,Credit Card
+ORD00350,2024-03-01,C0031,West,Ahmedabad,Stationery,Pen Set,4,263.82,0.2,844.22,633.17,211.05,Debit Card
+ORD00351,2024-07-13,C0157,East,Patna,Fashion,Running Shoes,3,3309.05,0.05,9430.79,6949.01,2481.78,Debit Card
+ORD00352,2024-01-17,C0219,West,Mumbai,Electronics,Smartphone,3,25043.25,0.05,71373.26,63108.99,8264.27,UPI
+ORD00353,2024-04-19,C0208,West,Mumbai,Fashion,Running Shoes,2,3268.78,0.0,6537.56,4576.29,1961.27,Debit Card
+ORD00354,2024-06-07,C0139,East,Patna,Electronics,Smartphone,2,24502.61,0.2,39204.18,41164.38,-1960.2,Debit Card
+ORD00355,2024-12-19,C0131,East,Kolkata,Electronics,Headphones,2,2115.5,0.1,3807.9,3046.32,761.58,Credit Card
+ORD00356,2024-12-28,C0203,North,Delhi,Electronics,Headphones,3,2253.96,0.05,6423.79,4868.55,1555.24,Net Banking
+ORD00357,2024-02-25,C0095,North,Chandigarh,Fashion,Backpack,3,1749.94,0.2,4199.86,3569.88,629.98,Net Banking
+ORD00358,2024-11-21,C0017,Central,Bhopal,Home Appliances,Coffee Maker,4,4287.06,0.0,17148.24,13032.66,4115.58,Debit Card
+ORD00359,2024-02-03,C0106,West,Ahmedabad,Fashion,Running Shoes,2,3366.59,0.2,5386.54,4713.23,673.31,Net Banking
+ORD00360,2024-09-30,C0165,Central,Bhopal,Electronics,Headphones,2,2179.08,0.1,3922.34,3137.88,784.46,UPI
+ORD00361,2024-11-04,C0033,West,Pune,Fashion,Backpack,1,1784.85,0.1,1606.37,1213.7,392.67,Cash
+ORD00362,2024-11-21,C0129,Central,Bhopal,Electronics,Headphones,2,2207.86,0.15,3753.36,3179.32,574.04,UPI
+ORD00363,2024-03-22,C0043,North,Jaipur,Electronics,Headphones,3,2287.29,0.1,6175.68,4940.55,1235.13,Credit Card
+ORD00364,2024-11-22,C0243,East,Patna,Furniture,Office Chair,4,6714.02,0.1,24170.47,20947.74,3222.73,Cash
+ORD00365,2024-02-12,C0163,East,Kolkata,Furniture,Desk,2,9171.28,0.05,17425.43,14674.05,2751.38,Cash
+ORD00366,2024-07-08,C0137,East,Kolkata,Furniture,Desk,3,9649.73,0.2,23159.35,23159.35,0.0,UPI
+ORD00367,2024-06-20,C0242,Central,Nagpur,Electronics,Headphones,1,2142.26,0.2,1713.81,1542.43,171.38,Cash
+ORD00368,2024-04-25,C0087,South,Bengaluru,Home Appliances,Coffee Maker,1,4066.16,0.2,3252.93,3090.28,162.65,Cash
+ORD00369,2024-01-09,C0243,North,Delhi,Electronics,Smartphone,1,23773.07,0.0,23773.07,19969.38,3803.69,Cash
+ORD00370,2024-10-08,C0107,East,Patna,Furniture,Office Chair,1,7221.58,0.2,5777.26,5632.83,144.43,Cash
+ORD00371,2024-05-02,C0165,North,Chandigarh,Fashion,Backpack,2,1784.63,0.1,3212.33,2427.1,785.23,Debit Card
+ORD00372,2024-08-29,C0117,West,Mumbai,Stationery,Pen Set,1,231.65,0.1,208.49,138.99,69.5,UPI
+ORD00373,2024-05-29,C0124,North,Delhi,Fashion,Running Shoes,2,3170.54,0.15,5389.92,4438.76,951.16,Net Banking
+ORD00374,2024-05-16,C0081,South,Chennai,Home Appliances,Coffee Maker,4,4001.58,0.05,15206.0,12164.8,3041.2,Debit Card
+ORD00375,2024-11-19,C0132,East,Bhubaneswar,Electronics,Headphones,1,2187.3,0.1,1968.57,1574.86,393.71,Cash
+ORD00376,2024-02-04,C0032,North,Chandigarh,Furniture,Office Chair,1,7106.65,0.15,6040.65,5543.19,497.46,Debit Card
+ORD00377,2024-09-25,C0013,West,Mumbai,Electronics,Headphones,3,2202.87,0.0,6608.61,4758.2,1850.41,Debit Card
+ORD00378,2024-09-29,C0247,West,Ahmedabad,Stationery,Pen Set,2,249.22,0.05,473.52,299.06,174.46,Credit Card
+ORD00379,2024-05-18,C0196,East,Patna,Stationery,Notebook,3,127.22,0.05,362.58,248.08,114.5,Credit Card
+ORD00380,2024-04-05,C0226,West,Ahmedabad,Fashion,Running Shoes,4,2940.2,0.15,9996.68,8232.56,1764.12,Debit Card
+ORD00381,2024-01-02,C0130,West,Mumbai,Electronics,Smartphone,2,23543.74,0.15,40024.36,39553.48,470.88,Net Banking
+ORD00382,2024-12-07,C0013,South,Bengaluru,Home Appliances,Coffee Maker,1,4102.08,0.1,3691.87,3117.58,574.29,UPI
+ORD00383,2024-12-11,C0074,East,Bhubaneswar,Home Appliances,Coffee Maker,4,4167.89,0.15,14170.83,12670.39,1500.44,Cash
+ORD00384,2024-03-28,C0226,North,Delhi,Stationery,Pen Set,1,246.64,0.05,234.31,147.98,86.33,Debit Card
+ORD00385,2024-01-12,C0103,East,Bhubaneswar,Stationery,Notebook,1,124.33,0.0,124.33,80.81,43.52,UPI
+ORD00386,2024-02-14,C0142,Central,Nagpur,Furniture,Office Chair,1,6843.81,0.1,6159.43,5338.17,821.26,Debit Card
+ORD00387,2024-01-25,C0196,North,Chandigarh,Fashion,Backpack,3,1817.18,0.15,4633.81,3707.05,926.76,Cash
+ORD00388,2024-10-30,C0033,East,Patna,Home Appliances,Coffee Maker,4,4019.43,0.0,16077.72,12219.07,3858.65,UPI
+ORD00389,2024-11-21,C0241,West,Pune,Stationery,Notebook,1,120.46,0.2,96.37,78.3,18.07,Debit Card
+ORD00390,2024-02-25,C0103,South,Bengaluru,Home Appliances,Coffee Maker,2,4100.19,0.2,6560.3,6232.29,328.01,Cash
+ORD00391,2024-09-29,C0183,North,Delhi,Electronics,Laptop,4,47539.41,0.05,180649.76,163535.57,17114.19,Debit Card
+ORD00392,2024-03-06,C0156,West,Ahmedabad,Fashion,Running Shoes,4,3041.22,0.05,11556.64,8515.42,3041.22,Cash
+ORD00393,2024-05-14,C0042,South,Chennai,Home Appliances,Coffee Maker,3,4047.87,0.1,10929.25,9229.14,1700.11,Net Banking
+ORD00394,2024-08-06,C0087,Central,Nagpur,Furniture,Desk,1,9415.34,0.2,7532.27,7532.27,0.0,Cash
+ORD00395,2024-09-19,C0077,Central,Nagpur,Fashion,Running Shoes,2,3089.66,0.2,4943.46,4325.52,617.94,Net Banking
+ORD00396,2024-11-15,C0107,North,Chandigarh,Stationery,Notebook,3,116.38,0.0,349.14,226.94,122.2,Cash
+ORD00397,2024-01-17,C0122,East,Patna,Electronics,Laptop,2,55279.17,0.2,88446.67,95080.17,-6633.5,Debit Card
+ORD00398,2024-03-12,C0150,Central,Nagpur,Furniture,Office Chair,4,6702.0,0.0,26808.0,20910.24,5897.76,Net Banking
+ORD00399,2024-04-12,C0038,South,Hyderabad,Home Appliances,Coffee Maker,3,3935.09,0.15,10034.48,8972.01,1062.47,Credit Card
+ORD00400,2024-04-23,C0005,North,Jaipur,Electronics,Smartphone,1,22397.17,0.05,21277.31,18813.62,2463.69,Net Banking
+ORD00401,2024-12-30,C0177,East,Bhubaneswar,Electronics,Headphones,3,2123.17,0.15,5414.08,4586.05,828.03,Credit Card
+ORD00402,2024-10-10,C0224,West,Ahmedabad,Home Appliances,Coffee Maker,2,4087.82,0.15,6949.29,6213.49,735.8,UPI
+ORD00403,2024-04-26,C0084,South,Hyderabad,Furniture,Office Chair,1,6618.65,0.2,5294.92,5162.55,132.37,Net Banking
+ORD00404,2024-12-20,C0118,Central,Indore,Stationery,Notebook,4,120.62,0.05,458.36,313.61,144.75,Cash
+ORD00405,2024-07-01,C0157,East,Patna,Stationery,Notebook,4,121.75,0.1,438.3,316.55,121.75,Net Banking
+ORD00406,2024-07-01,C0077,South,Bengaluru,Furniture,Desk,2,9060.94,0.2,14497.5,14497.5,0.0,Credit Card
+ORD00407,2024-06-07,C0082,East,Bhubaneswar,Furniture,Office Chair,2,6609.55,0.15,11236.24,10310.9,925.34,Net Banking
+ORD00408,2024-02-22,C0032,East,Patna,Furniture,Desk,3,9710.43,0.1,26218.16,23305.03,2913.13,Cash
+ORD00409,2024-12-07,C0245,Central,Indore,Stationery,Pen Set,2,237.96,0.1,428.33,285.55,142.78,Credit Card
+ORD00410,2024-01-06,C0089,East,Kolkata,Furniture,Desk,1,9394.86,0.0,9394.86,7515.89,1878.97,Net Banking
+ORD00411,2024-03-04,C0052,East,Patna,Fashion,Running Shoes,4,3268.65,0.05,12420.87,9152.22,3268.65,Cash
+ORD00412,2024-03-24,C0028,East,Patna,Furniture,Desk,3,9453.12,0.05,26941.39,22687.49,4253.9,Cash
+ORD00413,2024-04-11,C0172,Central,Bhopal,Furniture,Office Chair,1,7039.79,0.0,7039.79,5491.04,1548.75,Cash
+ORD00414,2024-02-18,C0026,South,Hyderabad,Furniture,Office Chair,2,6738.92,0.0,13477.84,10512.72,2965.12,Net Banking
+ORD00415,2024-01-07,C0175,East,Patna,Fashion,Running Shoes,2,3416.58,0.0,6833.16,4783.21,2049.95,Credit Card
+ORD00416,2024-09-04,C0168,North,Jaipur,Electronics,Headphones,1,2350.96,0.15,1998.32,1692.69,305.63,Net Banking
+ORD00417,2024-12-19,C0083,West,Ahmedabad,Furniture,Office Chair,2,6579.49,0.1,11843.08,10264.0,1579.08,Debit Card
+ORD00418,2024-02-14,C0137,North,Delhi,Home Appliances,Coffee Maker,1,4313.09,0.05,4097.44,3277.95,819.49,UPI
+ORD00419,2024-04-18,C0215,South,Chennai,Electronics,Headphones,4,2098.16,0.0,8392.64,6042.7,2349.94,Net Banking
+ORD00420,2024-07-03,C0003,West,Mumbai,Furniture,Desk,1,9338.34,0.0,9338.34,7470.67,1867.67,Debit Card
+ORD00421,2024-12-04,C0073,Central,Nagpur,Electronics,Smartphone,3,23913.99,0.1,64567.77,60263.25,4304.52,Net Banking
+ORD00422,2024-09-10,C0218,Central,Nagpur,Fashion,Running Shoes,1,3127.14,0.05,2970.78,2189.0,781.78,Cash
+ORD00423,2024-10-06,C0085,West,Pune,Furniture,Office Chair,1,6630.46,0.0,6630.46,5171.76,1458.7,Credit Card
+ORD00424,2024-07-31,C0004,West,Ahmedabad,Furniture,Desk,2,9207.56,0.05,17494.36,14732.1,2762.26,Debit Card
+ORD00425,2024-06-01,C0157,East,Patna,Furniture,Office Chair,3,6870.81,0.05,19581.81,16077.7,3504.11,Net Banking
+ORD00426,2024-03-13,C0103,West,Ahmedabad,Stationery,Notebook,2,123.72,0.0,247.44,160.84,86.6,UPI
+ORD00427,2024-11-11,C0240,South,Bengaluru,Fashion,Running Shoes,2,3179.17,0.1,5722.51,4450.84,1271.67,Credit Card
+ORD00428,2024-10-20,C0115,North,Chandigarh,Stationery,Pen Set,1,243.76,0.05,231.57,146.26,85.31,Debit Card
+ORD00429,2024-01-10,C0003,East,Bhubaneswar,Home Appliances,Coffee Maker,3,3902.26,0.2,9365.42,8897.15,468.27,Debit Card
+ORD00430,2024-09-18,C0171,East,Patna,Furniture,Office Chair,1,6369.07,0.0,6369.07,4967.87,1401.2,UPI
+ORD00431,2024-01-31,C0176,West,Pune,Electronics,Headphones,2,2107.96,0.15,3583.53,3035.46,548.07,Cash
+ORD00432,2024-09-26,C0095,East,Patna,Electronics,Smartphone,3,25112.96,0.1,67804.99,63284.66,4520.33,Cash
+ORD00433,2024-10-28,C0040,South,Bengaluru,Electronics,Headphones,4,2299.37,0.15,7817.86,6622.19,1195.67,Net Banking
+ORD00434,2024-02-17,C0234,Central,Indore,Stationery,Pen Set,4,253.6,0.2,811.52,608.64,202.88,Net Banking
+ORD00435,2024-06-07,C0175,Central,Nagpur,Furniture,Office Chair,1,6585.59,0.05,6256.31,5136.76,1119.55,Cash
+ORD00436,2024-02-15,C0181,North,Jaipur,Fashion,Running Shoes,4,3258.68,0.2,10427.78,9124.3,1303.48,Debit Card
+ORD00437,2024-07-26,C0213,North,Jaipur,Electronics,Smartphone,1,23515.62,0.0,23515.62,19753.12,3762.5,Cash
+ORD00438,2024-12-04,C0039,Central,Bhopal,Home Appliances,Coffee Maker,2,4180.29,0.2,6688.46,6354.04,334.42,Credit Card
+ORD00439,2024-01-30,C0175,East,Patna,Fashion,Running Shoes,4,3138.45,0.0,12553.8,8787.66,3766.14,Credit Card
+ORD00440,2024-05-25,C0115,Central,Indore,Electronics,Smartphone,4,23056.87,0.2,73781.98,77471.08,-3689.1,UPI
+ORD00441,2024-12-21,C0117,West,Mumbai,Fashion,Backpack,2,1805.45,0.15,3069.26,2455.41,613.85,Cash
+ORD00442,2024-04-19,C0186,North,Jaipur,Fashion,Running Shoes,2,3236.63,0.1,5825.93,4531.28,1294.65,UPI
+ORD00443,2024-02-18,C0149,West,Pune,Electronics,Laptop,4,52048.39,0.05,197783.88,179046.46,18737.42,UPI
+ORD00444,2024-06-27,C0139,North,Chandigarh,Stationery,Notebook,3,122.4,0.0,367.2,238.68,128.52,UPI
+ORD00445,2024-07-04,C0105,North,Chandigarh,Electronics,Laptop,1,54824.42,0.1,49341.98,47149.0,2192.98,Credit Card
+ORD00446,2024-08-29,C0229,South,Hyderabad,Stationery,Pen Set,1,261.17,0.1,235.05,156.7,78.35,Net Banking
+ORD00447,2024-04-24,C0175,West,Pune,Stationery,Pen Set,1,264.73,0.0,264.73,158.84,105.89,Cash
+ORD00448,2024-12-14,C0046,South,Hyderabad,Stationery,Notebook,3,117.77,0.0,353.31,229.65,123.66,Cash
+ORD00449,2024-07-09,C0214,West,Ahmedabad,Electronics,Headphones,2,2205.23,0.05,4189.94,3175.53,1014.41,UPI
+ORD00450,2024-04-14,C0109,North,Chandigarh,Fashion,Running Shoes,2,3153.84,0.2,5046.14,4415.38,630.76,Cash
+ORD00451,2024-12-16,C0089,West,Mumbai,Furniture,Office Chair,4,6759.17,0.15,22981.18,21088.61,1892.57,Credit Card
+ORD00452,2024-12-03,C0208,East,Kolkata,Electronics,Smartphone,4,22690.12,0.0,90760.48,76238.8,14521.68,Net Banking
+ORD00453,2024-07-01,C0018,Central,Bhopal,Furniture,Office Chair,2,7161.0,0.05,13605.9,11171.16,2434.74,UPI
+ORD00454,2024-01-10,C0173,Central,Bhopal,Fashion,Running Shoes,2,3110.75,0.2,4977.2,4355.05,622.15,UPI
+ORD00455,2024-08-05,C0113,South,Hyderabad,Electronics,Laptop,2,50679.79,0.15,86155.64,87169.24,-1013.6,Credit Card
+ORD00456,2024-07-21,C0129,Central,Bhopal,Electronics,Laptop,3,50856.16,0.05,144940.06,131208.89,13731.17,Debit Card
+ORD00457,2024-02-24,C0148,South,Hyderabad,Home Appliances,Coffee Maker,4,4094.47,0.1,14740.09,12447.19,2292.9,Cash
+ORD00458,2024-08-19,C0170,East,Kolkata,Furniture,Desk,2,10078.43,0.05,19149.02,16125.49,3023.53,Cash
+ORD00459,2024-11-02,C0016,South,Chennai,Furniture,Desk,2,9832.28,0.1,17698.1,15731.65,1966.45,Cash
+ORD00460,2024-02-08,C0143,Central,Nagpur,Electronics,Headphones,1,2207.5,0.15,1876.38,1589.4,286.98,Net Banking
+ORD00461,2024-09-21,C0082,North,Chandigarh,Stationery,Pen Set,4,246.09,0.2,787.49,590.62,196.87,Net Banking
+ORD00462,2024-02-21,C0048,West,Mumbai,Furniture,Desk,1,9483.52,0.15,8060.99,7586.82,474.17,Cash
+ORD00463,2024-09-30,C0220,West,Mumbai,Furniture,Office Chair,3,6601.02,0.1,17822.75,15446.39,2376.36,Credit Card
+ORD00464,2024-06-01,C0248,West,Mumbai,Fashion,Backpack,2,1841.71,0.15,3130.91,2504.73,626.18,Net Banking
+ORD00465,2024-01-03,C0063,Central,Nagpur,Electronics,Headphones,1,2245.7,0.15,1908.84,1616.9,291.94,Debit Card
+ORD00466,2024-12-18,C0217,South,Chennai,Electronics,Smartphone,3,25291.05,0.15,64492.18,63733.45,758.73,Debit Card
+ORD00467,2024-03-01,C0069,North,Jaipur,Furniture,Office Chair,3,6710.76,0.0,20132.28,15703.18,4429.1,Net Banking
+ORD00468,2024-08-05,C0049,Central,Nagpur,Electronics,Laptop,4,52678.96,0.0,210715.84,181215.62,29500.22,Cash
+ORD00469,2024-03-07,C0223,Central,Bhopal,Fashion,Running Shoes,4,3202.62,0.05,12169.96,8967.34,3202.62,Debit Card
+ORD00470,2024-12-06,C0247,East,Kolkata,Furniture,Office Chair,3,6657.26,0.05,18973.19,15577.99,3395.2,UPI
+ORD00471,2024-09-26,C0102,West,Mumbai,Home Appliances,Coffee Maker,4,4152.19,0.05,15778.32,12622.66,3155.66,Credit Card
+ORD00472,2024-10-20,C0120,Central,Indore,Furniture,Desk,3,9427.51,0.15,24040.15,22626.02,1414.13,Cash
+ORD00473,2024-06-06,C0132,East,Bhubaneswar,Furniture,Desk,2,8778.27,0.1,15800.89,14045.23,1755.66,Net Banking
+ORD00474,2024-06-19,C0235,West,Mumbai,Fashion,Running Shoes,3,2974.42,0.1,8030.93,6246.28,1784.65,Credit Card
+ORD00475,2024-08-19,C0145,East,Bhubaneswar,Stationery,Pen Set,1,250.53,0.0,250.53,150.32,100.21,Credit Card
+ORD00476,2024-10-13,C0240,South,Bengaluru,Furniture,Desk,2,9583.27,0.2,15333.23,15333.23,0.0,Cash
+ORD00477,2024-11-05,C0040,Central,Nagpur,Stationery,Pen Set,4,249.8,0.1,899.28,599.52,299.76,Credit Card
+ORD00478,2024-01-07,C0214,East,Kolkata,Stationery,Pen Set,2,267.53,0.2,428.05,321.04,107.01,Credit Card
+ORD00479,2024-08-30,C0196,West,Ahmedabad,Stationery,Notebook,4,120.71,0.1,434.56,313.85,120.71,Net Banking
+ORD00480,2024-02-09,C0044,West,Pune,Electronics,Headphones,3,2166.19,0.1,5848.71,4678.97,1169.74,Credit Card
+ORD00481,2024-04-15,C0165,Central,Indore,Electronics,Headphones,2,2036.05,0.2,3257.68,2931.91,325.77,UPI
+ORD00482,2024-10-29,C0196,Central,Bhopal,Electronics,Smartphone,4,24216.42,0.0,96865.68,81367.17,15498.51,UPI
+ORD00483,2024-04-01,C0182,West,Mumbai,Furniture,Office Chair,1,6425.0,0.0,6425.0,5011.5,1413.5,Credit Card
+ORD00484,2024-10-17,C0096,North,Delhi,Fashion,Backpack,4,1758.33,0.15,5978.32,4782.66,1195.66,UPI
+ORD00485,2024-06-17,C0169,Central,Nagpur,Home Appliances,Coffee Maker,4,3961.47,0.15,13469.0,12042.87,1426.13,Net Banking
+ORD00486,2024-03-25,C0106,North,Delhi,Fashion,Backpack,1,1803.37,0.2,1442.7,1226.29,216.41,UPI
+ORD00487,2024-05-01,C0074,North,Jaipur,Furniture,Desk,3,8653.4,0.2,20768.16,20768.16,0.0,UPI
+ORD00488,2024-07-12,C0028,Central,Nagpur,Stationery,Pen Set,2,255.37,0.05,485.2,306.44,178.76,UPI
+ORD00489,2024-10-06,C0159,Central,Bhopal,Furniture,Office Chair,3,6740.24,0.05,19209.68,15772.16,3437.52,Cash
+ORD00490,2024-08-09,C0021,East,Bhubaneswar,Furniture,Desk,2,8675.16,0.15,14747.77,13880.26,867.51,Debit Card
+ORD00491,2024-12-06,C0179,West,Pune,Home Appliances,Coffee Maker,3,4276.92,0.05,12189.22,9751.38,2437.84,Credit Card
+ORD00492,2024-11-12,C0024,East,Patna,Electronics,Smartphone,3,21666.48,0.0,64999.44,54599.53,10399.91,Net Banking
+ORD00493,2024-10-01,C0015,West,Pune,Fashion,Backpack,1,1725.66,0.15,1466.81,1173.45,293.36,UPI
+ORD00494,2024-08-08,C0166,South,Bengaluru,Fashion,Running Shoes,2,3290.11,0.15,5593.19,4606.15,987.04,Debit Card
+ORD00495,2024-04-15,C0059,Central,Bhopal,Fashion,Backpack,1,1825.45,0.0,1825.45,1241.31,584.14,Credit Card
+ORD00496,2024-05-30,C0237,Central,Indore,Furniture,Desk,4,9688.02,0.0,38752.08,31001.66,7750.42,UPI
+ORD00497,2024-02-13,C0046,East,Patna,Home Appliances,Coffee Maker,3,4070.88,0.0,12212.64,9281.61,2931.03,Debit Card
+ORD00498,2024-05-16,C0193,North,Delhi,Home Appliances,Coffee Maker,4,4153.96,0.05,15785.05,12628.04,3157.01,Net Banking
+ORD00499,2024-12-04,C0062,North,Chandigarh,Electronics,Headphones,3,2291.66,0.2,5499.98,4949.99,549.99,Cash
+ORD00500,2024-06-04,C0099,West,Ahmedabad,Fashion,Backpack,2,1752.09,0.1,3153.76,2382.84,770.92,Credit Card
+ORD00501,2024-02-11,C0026,North,Jaipur,Stationery,Notebook,3,119.91,0.0,359.73,233.82,125.91,Net Banking
+ORD00502,2024-08-25,C0197,South,Bengaluru,Stationery,Notebook,3,113.44,0.2,272.26,221.21,51.05,Cash
+ORD00503,2024-12-17,C0163,Central,Indore,Stationery,Notebook,1,124.06,0.0,124.06,80.64,43.42,Debit Card
+ORD00504,2024-11-12,C0142,West,Pune,Furniture,Office Chair,1,6869.72,0.1,6182.75,5358.38,824.37,Net Banking
+ORD00505,2024-04-10,C0022,West,Mumbai,Home Appliances,Coffee Maker,4,4082.23,0.15,13879.58,12409.98,1469.6,Cash
+ORD00506,2024-06-14,C0069,East,Kolkata,Electronics,Smartphone,1,24623.3,0.0,24623.3,20683.57,3939.73,Credit Card
+ORD00507,2024-07-12,C0082,West,Ahmedabad,Electronics,Headphones,2,2117.24,0.15,3599.31,3048.83,550.48,Debit Card
+ORD00508,2024-03-31,C0114,North,Delhi,Electronics,Laptop,2,53595.31,0.1,96471.56,92183.93,4287.63,Debit Card
+ORD00509,2024-04-08,C0048,East,Kolkata,Electronics,Headphones,1,2231.72,0.0,2231.72,1606.84,624.88,Net Banking
+ORD00510,2024-03-27,C0105,West,Ahmedabad,Fashion,Backpack,2,1917.15,0.2,3067.44,2607.32,460.12,UPI
+ORD00511,2024-12-29,C0024,North,Delhi,Stationery,Notebook,1,122.76,0.2,98.21,79.79,18.42,Cash
+ORD00512,2024-09-29,C0075,Central,Indore,Stationery,Pen Set,1,273.72,0.0,273.72,164.23,109.49,Net Banking
+ORD00513,2024-11-02,C0147,West,Mumbai,Fashion,Backpack,4,1749.73,0.05,6648.97,4759.27,1889.7,Cash
+ORD00514,2024-10-25,C0036,South,Hyderabad,Stationery,Pen Set,3,253.74,0.05,723.16,456.73,266.43,Debit Card
+ORD00515,2024-12-16,C0017,East,Bhubaneswar,Fashion,Running Shoes,2,3141.01,0.05,5967.92,4397.41,1570.51,Credit Card
+ORD00516,2024-02-08,C0124,West,Pune,Stationery,Pen Set,1,240.97,0.1,216.87,144.58,72.29,UPI
+ORD00517,2024-11-17,C0153,East,Bhubaneswar,Furniture,Office Chair,2,6877.79,0.15,11692.24,10729.35,962.89,Cash
+ORD00518,2024-01-25,C0078,South,Chennai,Electronics,Smartphone,4,23384.88,0.05,88862.54,78573.2,10289.34,UPI
+ORD00519,2024-06-22,C0206,West,Pune,Home Appliances,Coffee Maker,3,4084.34,0.15,10415.07,9312.3,1102.77,Debit Card
+ORD00520,2024-08-04,C0035,West,Pune,Stationery,Pen Set,2,247.79,0.2,396.46,297.35,99.11,Debit Card
+ORD00521,2024-05-10,C0081,East,Patna,Furniture,Office Chair,2,6492.53,0.15,11037.3,10128.35,908.95,Credit Card
+ORD00522,2024-02-23,C0248,West,Pune,Furniture,Desk,4,9617.25,0.15,32698.65,30775.2,1923.45,Cash
+ORD00523,2024-03-11,C0210,South,Chennai,Stationery,Pen Set,1,254.08,0.1,228.67,152.45,76.22,Net Banking
+ORD00524,2024-10-28,C0152,East,Kolkata,Home Appliances,Coffee Maker,4,4046.01,0.05,15374.84,12299.87,3074.97,Cash
+ORD00525,2024-04-26,C0244,South,Hyderabad,Fashion,Backpack,1,1774.15,0.0,1774.15,1206.42,567.73,Net Banking
+ORD00526,2024-04-23,C0210,South,Chennai,Furniture,Desk,4,9415.56,0.0,37662.24,30129.79,7532.45,Net Banking
+ORD00527,2024-12-03,C0065,West,Mumbai,Furniture,Desk,4,9804.67,0.05,37257.75,31374.94,5882.81,Credit Card
+ORD00528,2024-02-22,C0154,West,Pune,Electronics,Smartphone,2,22544.1,0.15,38324.97,37874.09,450.88,Net Banking
+ORD00529,2024-11-30,C0237,Central,Indore,Fashion,Backpack,2,1776.08,0.2,2841.73,2415.47,426.26,Net Banking
+ORD00530,2024-12-02,C0153,Central,Bhopal,Stationery,Notebook,2,121.58,0.2,194.53,158.05,36.48,UPI
+ORD00531,2024-08-06,C0166,North,Delhi,Stationery,Notebook,1,125.58,0.05,119.3,81.63,37.67,Cash
+ORD00532,2024-03-01,C0248,North,Jaipur,Stationery,Pen Set,4,260.9,0.1,939.24,626.16,313.08,Net Banking
+ORD00533,2024-02-26,C0057,North,Delhi,Electronics,Smartphone,1,22727.61,0.1,20454.85,19091.19,1363.66,Cash
+ORD00534,2024-04-13,C0057,Central,Nagpur,Home Appliances,Coffee Maker,3,4218.98,0.2,10125.55,9619.27,506.28,Net Banking
+ORD00535,2024-07-29,C0177,East,Bhubaneswar,Fashion,Running Shoes,3,3020.21,0.2,7248.5,6342.44,906.06,Cash
+ORD00536,2024-02-26,C0027,South,Chennai,Electronics,Laptop,4,51955.78,0.15,176649.65,178727.88,-2078.23,Debit Card
+ORD00537,2024-06-15,C0090,West,Mumbai,Electronics,Smartphone,4,24467.1,0.05,92974.98,82209.46,10765.52,Debit Card
+ORD00538,2024-02-12,C0124,East,Bhubaneswar,Furniture,Office Chair,4,6842.19,0.2,21895.01,21347.63,547.38,Debit Card
+ORD00539,2024-07-16,C0082,West,Mumbai,Fashion,Running Shoes,4,3365.04,0.15,11441.14,9422.11,2019.03,UPI
+ORD00540,2024-01-08,C0218,East,Kolkata,Electronics,Smartphone,4,25029.87,0.0,100119.48,84100.36,16019.12,Debit Card
+ORD00541,2024-09-15,C0133,North,Jaipur,Electronics,Headphones,4,2175.56,0.05,8267.13,6265.61,2001.52,Credit Card
+ORD00542,2024-01-21,C0110,Central,Bhopal,Stationery,Notebook,2,119.31,0.2,190.9,155.1,35.8,Net Banking
+ORD00543,2024-03-12,C0164,South,Chennai,Electronics,Headphones,2,2207.25,0.05,4193.77,3178.44,1015.33,Net Banking
+ORD00544,2024-03-04,C0116,West,Mumbai,Home Appliances,Coffee Maker,2,4279.2,0.05,8130.48,6504.38,1626.1,Cash
+ORD00545,2024-10-30,C0053,West,Pune,Electronics,Laptop,3,52612.25,0.05,149944.91,135739.61,14205.3,Debit Card
+ORD00546,2024-01-20,C0048,North,Jaipur,Electronics,Smartphone,1,23230.71,0.2,18584.57,19513.8,-929.23,Debit Card
+ORD00547,2024-06-05,C0068,East,Kolkata,Fashion,Running Shoes,1,3365.47,0.0,3365.47,2355.83,1009.64,Net Banking
+ORD00548,2024-08-03,C0100,Central,Nagpur,Stationery,Notebook,4,117.72,0.2,376.7,306.07,70.63,Cash
+ORD00549,2024-07-07,C0091,West,Ahmedabad,Electronics,Smartphone,2,22428.18,0.1,40370.72,37679.34,2691.38,Net Banking
+ORD00550,2024-09-05,C0152,Central,Bhopal,Furniture,Desk,1,10119.22,0.2,8095.38,8095.38,0.0,UPI
+ORD00551,2024-10-20,C0079,South,Chennai,Electronics,Smartphone,4,23846.7,0.05,90617.46,80124.91,10492.55,UPI
+ORD00552,2024-05-23,C0100,South,Chennai,Electronics,Headphones,1,2244.32,0.2,1795.46,1615.91,179.55,Net Banking
+ORD00553,2024-10-29,C0109,Central,Bhopal,Home Appliances,Coffee Maker,4,4269.69,0.15,14516.95,12979.86,1537.09,Credit Card
+ORD00554,2024-04-26,C0143,West,Ahmedabad,Fashion,Backpack,4,1779.59,0.05,6762.44,4840.48,1921.96,Credit Card
+ORD00555,2024-12-25,C0081,West,Pune,Electronics,Headphones,2,2162.14,0.05,4108.07,3113.48,994.59,Net Banking
+ORD00556,2024-07-03,C0125,Central,Bhopal,Stationery,Notebook,1,117.56,0.0,117.56,76.41,41.15,Credit Card
+ORD00557,2024-09-25,C0168,South,Chennai,Fashion,Backpack,1,1816.12,0.2,1452.9,1234.96,217.94,Net Banking
+ORD00558,2024-11-15,C0182,West,Ahmedabad,Fashion,Running Shoes,3,3273.0,0.15,8346.15,6873.3,1472.85,Net Banking
+ORD00559,2024-10-16,C0008,West,Mumbai,Electronics,Smartphone,3,24431.09,0.2,58634.62,61566.35,-2931.73,Credit Card
+ORD00560,2024-11-06,C0138,East,Kolkata,Furniture,Desk,3,9360.73,0.05,26678.08,22465.75,4212.33,Debit Card
+ORD00561,2024-07-14,C0141,South,Chennai,Home Appliances,Coffee Maker,4,3875.0,0.15,13175.0,11780.0,1395.0,Cash
+ORD00562,2024-01-16,C0199,North,Jaipur,Electronics,Smartphone,3,25059.19,0.1,67659.81,63149.16,4510.65,Cash
+ORD00563,2024-06-28,C0140,East,Patna,Electronics,Laptop,1,50449.07,0.15,42881.71,43386.2,-504.49,Credit Card
+ORD00564,2024-03-07,C0224,West,Mumbai,Furniture,Office Chair,2,7330.57,0.1,13195.03,11435.69,1759.34,UPI
+ORD00565,2024-11-20,C0113,West,Pune,Stationery,Notebook,2,124.08,0.0,248.16,161.3,86.86,UPI
+ORD00566,2024-03-27,C0221,South,Bengaluru,Home Appliances,Coffee Maker,2,4104.02,0.1,7387.24,6238.11,1149.13,Cash
+ORD00567,2024-03-24,C0201,West,Mumbai,Home Appliances,Coffee Maker,2,4069.95,0.05,7732.9,6186.32,1546.58,Credit Card
+ORD00568,2024-04-01,C0137,South,Bengaluru,Home Appliances,Coffee Maker,4,4156.04,0.1,14961.74,12634.36,2327.38,Debit Card
+ORD00569,2024-08-22,C0181,Central,Nagpur,Electronics,Headphones,3,2213.96,0.1,5977.69,4782.15,1195.54,Debit Card
+ORD00570,2024-07-27,C0231,East,Patna,Furniture,Desk,2,9196.94,0.2,14715.1,14715.1,0.0,UPI
+ORD00571,2024-12-12,C0222,South,Chennai,Electronics,Laptop,1,53676.49,0.1,48308.84,46161.78,2147.06,Credit Card
+ORD00572,2024-05-31,C0213,South,Bengaluru,Electronics,Headphones,2,2250.41,0.1,4050.74,3240.59,810.15,Credit Card
+ORD00573,2024-04-13,C0162,West,Pune,Electronics,Headphones,4,2179.14,0.2,6973.25,6275.92,697.33,Debit Card
+ORD00574,2024-01-18,C0163,West,Pune,Fashion,Running Shoes,1,3095.95,0.0,3095.95,2167.16,928.79,UPI
+ORD00575,2024-01-03,C0117,West,Ahmedabad,Furniture,Desk,4,8956.21,0.1,32242.36,28659.87,3582.49,Net Banking
+ORD00576,2024-05-16,C0188,East,Patna,Electronics,Laptop,1,52431.25,0.0,52431.25,45090.88,7340.37,Net Banking
+ORD00577,2024-12-03,C0056,East,Kolkata,Fashion,Backpack,1,1772.28,0.15,1506.44,1205.15,301.29,Net Banking
+ORD00578,2024-07-10,C0213,South,Chennai,Furniture,Desk,3,8517.26,0.1,22996.6,20441.42,2555.18,Debit Card
+ORD00579,2024-11-22,C0145,East,Patna,Home Appliances,Coffee Maker,1,4260.84,0.05,4047.8,3238.24,809.56,Net Banking
+ORD00580,2024-02-07,C0026,East,Patna,Electronics,Laptop,2,50790.38,0.0,101580.76,87359.45,14221.31,Net Banking
+ORD00581,2024-02-04,C0117,North,Delhi,Electronics,Headphones,4,2092.92,0.15,7115.93,6027.61,1088.32,UPI
+ORD00582,2024-10-31,C0041,West,Mumbai,Electronics,Headphones,1,2310.78,0.1,2079.7,1663.76,415.94,Debit Card
+ORD00583,2024-02-08,C0022,North,Jaipur,Stationery,Notebook,3,121.22,0.1,327.29,236.38,90.91,Debit Card
+ORD00584,2024-01-19,C0186,South,Bengaluru,Stationery,Pen Set,3,270.35,0.1,729.95,486.63,243.32,Credit Card
+ORD00585,2024-05-27,C0001,West,Ahmedabad,Electronics,Smartphone,1,23742.48,0.0,23742.48,19943.68,3798.8,Credit Card
+ORD00586,2024-12-03,C0058,West,Mumbai,Electronics,Headphones,2,2154.32,0.2,3446.91,3102.22,344.69,Cash
+ORD00587,2024-09-08,C0210,West,Mumbai,Electronics,Laptop,3,52928.01,0.1,142905.63,136554.27,6351.36,UPI
+ORD00588,2024-02-06,C0019,West,Ahmedabad,Electronics,Headphones,1,2191.9,0.15,1863.12,1578.17,284.95,Credit Card
+ORD00589,2024-11-01,C0081,West,Mumbai,Electronics,Smartphone,3,25232.43,0.0,75697.29,63585.72,12111.57,Debit Card
+ORD00590,2024-11-03,C0165,East,Kolkata,Stationery,Pen Set,4,249.0,0.05,946.2,597.6,348.6,Credit Card
+ORD00591,2024-10-19,C0157,North,Jaipur,Home Appliances,Coffee Maker,1,4113.02,0.0,4113.02,3125.9,987.12,Credit Card
+ORD00592,2024-11-25,C0236,West,Pune,Furniture,Office Chair,4,7224.91,0.05,27454.66,22541.72,4912.94,Net Banking
+ORD00593,2024-03-28,C0023,Central,Nagpur,Fashion,Running Shoes,2,3307.85,0.05,6284.91,4630.99,1653.92,UPI
+ORD00594,2024-12-23,C0090,South,Bengaluru,Home Appliances,Coffee Maker,3,3996.02,0.15,10189.85,9110.93,1078.92,Net Banking
+ORD00595,2024-04-27,C0166,East,Kolkata,Furniture,Office Chair,3,6909.41,0.1,18655.41,16168.02,2487.39,UPI
+ORD00596,2024-10-19,C0185,South,Hyderabad,Home Appliances,Coffee Maker,2,4241.86,0.2,6786.98,6447.63,339.35,Cash
+ORD00597,2024-07-30,C0053,East,Patna,Electronics,Laptop,2,49658.76,0.1,89385.77,85413.07,3972.7,Cash
+ORD00598,2024-10-11,C0076,Central,Nagpur,Furniture,Office Chair,3,6476.26,0.15,16514.46,15154.45,1360.01,UPI
+ORD00599,2024-08-17,C0062,South,Chennai,Stationery,Pen Set,3,234.53,0.0,703.59,422.15,281.44,Net Banking
+ORD00600,2024-08-22,C0093,Central,Bhopal,Fashion,Backpack,1,1806.9,0.0,1806.9,1228.69,578.21,Debit Card
+ORD00601,2024-08-12,C0094,South,Chennai,Home Appliances,Coffee Maker,2,4098.07,0.15,6966.72,6229.07,737.65,Cash
+ORD00602,2024-10-11,C0151,South,Chennai,Electronics,Smartphone,1,22101.25,0.0,22101.25,18565.05,3536.2,UPI
+ORD00603,2024-09-26,C0237,North,Chandigarh,Furniture,Office Chair,1,6761.25,0.0,6761.25,5273.78,1487.47,UPI
+ORD00604,2024-02-19,C0197,West,Ahmedabad,Furniture,Desk,4,10196.92,0.2,32630.14,32630.14,0.0,Net Banking
+ORD00605,2024-10-28,C0164,West,Ahmedabad,Stationery,Pen Set,1,246.58,0.0,246.58,147.95,98.63,Cash
+ORD00606,2024-07-14,C0022,Central,Nagpur,Electronics,Headphones,4,2331.35,0.1,8392.86,6714.29,1678.57,Debit Card
+ORD00607,2024-04-27,C0138,North,Jaipur,Furniture,Office Chair,2,6934.07,0.05,13174.73,10817.15,2357.58,Debit Card
+ORD00608,2024-07-06,C0179,West,Ahmedabad,Electronics,Smartphone,2,24096.25,0.1,43373.25,40481.7,2891.55,Net Banking
+ORD00609,2024-12-18,C0237,South,Bengaluru,Furniture,Office Chair,3,6985.07,0.0,20955.21,16345.06,4610.15,Net Banking
+ORD00610,2024-11-09,C0015,North,Chandigarh,Home Appliances,Coffee Maker,4,3983.84,0.2,12748.29,12110.87,637.42,Debit Card
+ORD00611,2024-10-31,C0180,South,Bengaluru,Electronics,Laptop,4,49501.13,0.05,188104.29,170283.89,17820.4,UPI
+ORD00612,2024-06-17,C0133,South,Chennai,Stationery,Notebook,2,121.38,0.2,194.21,157.79,36.42,Debit Card
+ORD00613,2024-10-13,C0188,South,Chennai,Electronics,Headphones,2,2152.55,0.1,3874.59,3099.67,774.92,UPI
+ORD00614,2024-05-20,C0135,North,Chandigarh,Stationery,Pen Set,2,249.8,0.1,449.64,299.76,149.88,UPI
+ORD00615,2024-09-07,C0128,East,Patna,Home Appliances,Coffee Maker,3,3946.21,0.0,11838.63,8997.36,2841.27,Net Banking
+ORD00616,2024-08-21,C0220,Central,Indore,Electronics,Laptop,3,51356.42,0.15,130958.87,132499.56,-1540.69,Cash
+ORD00617,2024-04-01,C0198,South,Chennai,Electronics,Headphones,2,2224.86,0.1,4004.75,3203.8,800.95,UPI
+ORD00618,2024-04-07,C0190,Central,Nagpur,Electronics,Smartphone,2,23033.93,0.05,43764.47,38697.0,5067.47,Cash
+ORD00619,2024-01-23,C0012,North,Delhi,Electronics,Laptop,1,49849.71,0.05,47357.22,42870.75,4486.47,Net Banking
+ORD00620,2024-02-21,C0239,East,Bhubaneswar,Electronics,Headphones,4,2156.4,0.05,8194.32,6210.43,1983.89,UPI
+ORD00621,2024-06-07,C0083,Central,Nagpur,Stationery,Pen Set,2,261.6,0.05,497.04,313.92,183.12,Credit Card
+ORD00622,2024-06-23,C0212,West,Ahmedabad,Stationery,Notebook,1,121.39,0.1,109.25,78.9,30.35,UPI
+ORD00623,2024-03-01,C0173,Central,Indore,Electronics,Smartphone,1,24418.92,0.2,19535.14,20511.89,-976.75,UPI
+ORD00624,2024-06-01,C0245,South,Bengaluru,Fashion,Backpack,2,1667.25,0.0,3334.5,2267.46,1067.04,Net Banking
+ORD00625,2024-08-08,C0084,North,Chandigarh,Furniture,Desk,4,10164.17,0.1,36591.01,32525.34,4065.67,UPI
+ORD00626,2024-03-25,C0052,Central,Indore,Electronics,Laptop,4,52240.87,0.1,188067.13,179708.59,8358.54,Debit Card
+ORD00627,2024-05-03,C0119,Central,Indore,Home Appliances,Coffee Maker,2,4178.66,0.05,7939.45,6351.56,1587.89,Debit Card
+ORD00628,2024-05-14,C0195,Central,Indore,Furniture,Office Chair,1,7013.15,0.2,5610.52,5470.26,140.26,Credit Card
+ORD00629,2024-07-03,C0060,South,Bengaluru,Stationery,Pen Set,4,235.28,0.0,941.12,564.67,376.45,Cash
+ORD00630,2024-05-13,C0001,East,,Electronics,Laptop,2,52382.73,0.1,94288.91,90098.3,4190.61,Net Banking
+ORD00631,2024-09-25,C0061,East,Kolkata,Furniture,Office Chair,1,7112.26,0.2,5689.81,5547.56,142.25,Net Banking
+ORD00632,2024-04-29,C0024,West,Mumbai,Electronics,Headphones,4,2175.73,0.1,7832.63,6266.1,1566.53,UPI
+ORD00633,2024-06-07,C0118,South,Hyderabad,Stationery,Pen Set,1,238.9,0.1,215.01,143.34,71.67,UPI
+ORD00634,2024-05-18,C0164,Central,Bhopal,Fashion,Backpack,4,1626.77,0.05,6181.73,4424.81,1756.92,Net Banking
+ORD00635,2024-03-07,C0112,North,Jaipur,Home Appliances,Coffee Maker,2,4072.97,0.0,8145.94,6190.91,1955.03,Credit Card
+ORD00636,2024-09-07,C0238,South,Chennai,Furniture,Desk,4,9358.87,0.1,33691.93,29948.38,3743.55,Net Banking
+ORD00637,2024-03-26,C0060,East,Bhubaneswar,Fashion,Running Shoes,2,3334.23,0.1,6001.61,4667.92,1333.69,UPI
+ORD00638,2024-04-18,C0040,South,Bengaluru,Home Appliances,Coffee Maker,2,4075.55,0.0,8151.1,6194.84,1956.26,UPI
+ORD00639,2024-10-16,C0105,South,Chennai,Fashion,Running Shoes,3,3269.14,0.1,8826.68,6865.19,1961.49,UPI
+ORD00640,2024-12-12,C0079,Central,Indore,Furniture,Office Chair,2,6932.18,0.15,11784.71,10814.2,970.51,Net Banking
+ORD00641,2024-09-01,C0207,East,Kolkata,Electronics,Smartphone,2,24824.44,0.05,47166.44,41705.06,5461.38,Debit Card
+ORD00642,2024-11-30,C0038,Central,Bhopal,Furniture,Office Chair,3,6522.77,0.1,17611.48,15263.28,2348.2,UPI
+ORD00643,2024-11-07,C0013,South,Chennai,Stationery,Pen Set,4,241.61,0.2,773.15,579.86,193.29,Debit Card
+ORD00644,2024-06-24,C0219,East,Kolkata,Electronics,Laptop,1,53363.59,0.15,45359.05,45892.69,-533.64,Net Banking
+ORD00645,2024-10-08,C0025,Central,Nagpur,Fashion,Backpack,1,1741.39,0.05,1654.32,1184.15,470.17,Net Banking
+ORD00646,2024-04-29,C0016,North,Delhi,Electronics,Smartphone,4,25273.75,0.0,101095.0,84919.8,16175.2,Credit Card
+ORD00647,2024-06-17,C0176,South,Bengaluru,Stationery,Pen Set,1,257.35,0.1,231.62,154.41,77.21,UPI
+ORD00648,2024-07-14,C0006,Central,Nagpur,Furniture,Desk,4,9578.79,0.0,38315.16,30652.13,7663.03,UPI
+ORD00649,2024-12-16,C0024,South,Hyderabad,Fashion,Running Shoes,3,3352.75,0.05,9555.34,7040.77,2514.57,Debit Card
+ORD00650,2024-11-05,C0044,North,Delhi,Fashion,Running Shoes,2,3173.49,0.0,6346.98,4442.89,1904.09,Cash
+ORD00651,2024-06-27,C0008,West,Ahmedabad,Stationery,Pen Set,2,242.97,0.15,413.05,291.56,121.49,Net Banking
+ORD00652,2024-08-26,C0233,West,Mumbai,Stationery,Notebook,2,122.32,0.05,232.41,159.02,73.39,Credit Card
+ORD00653,2024-03-14,C0009,East,Bhubaneswar,Fashion,Running Shoes,1,3024.49,0.05,2873.27,2117.14,756.13,Cash
+ORD00654,2024-10-20,C0128,Central,Nagpur,Furniture,Office Chair,1,6627.61,0.1,5964.85,5169.54,795.31,Net Banking
+ORD00655,2024-07-20,C0072,Central,Indore,Electronics,Laptop,3,51334.85,0.0,154004.55,132443.91,21560.64,Net Banking
+ORD00656,2024-07-13,C0064,South,Chennai,Furniture,Office Chair,4,6472.53,0.2,20712.1,20194.29,517.81,Cash
+ORD00657,2024-10-06,C0140,North,Chandigarh,Stationery,Notebook,1,116.94,0.15,99.4,76.01,23.39,Net Banking
+ORD00658,2024-08-19,C0100,East,Patna,Fashion,Backpack,3,1848.61,0.1,4991.25,3771.16,1220.09,Debit Card
+ORD00659,2024-01-27,C0057,South,Bengaluru,Stationery,Notebook,1,119.39,0.2,95.51,77.6,17.91,UPI
+ORD00660,2024-04-15,C0092,East,Kolkata,Fashion,Running Shoes,4,3156.09,0.2,10099.49,8837.05,1262.44,Cash
+ORD00661,2024-03-05,C0169,South,Bengaluru,Electronics,Smartphone,4,23314.08,0.05,88593.5,78335.31,10258.19,Credit Card
+ORD00662,2024-09-25,C0148,East,Patna,Electronics,Laptop,1,49912.77,0.05,47417.13,42924.98,4492.15,Net Banking
+ORD00663,2024-01-13,C0152,East,Kolkata,Electronics,Headphones,2,2151.12,0.05,4087.13,3097.61,989.52,Debit Card
+ORD00664,2024-03-14,C0243,East,Patna,Electronics,Laptop,1,49882.48,0.1,44894.23,42898.93,1995.3,Cash
+ORD00665,2024-08-06,C0215,Central,Bhopal,Home Appliances,Coffee Maker,3,4204.71,0.05,11983.42,9586.74,2396.68,Net Banking
+ORD00666,2024-09-10,C0010,Central,Indore,Electronics,Headphones,2,2077.79,0.15,3532.24,2992.02,540.22,UPI
+ORD00667,2024-07-02,C0006,North,Delhi,Home Appliances,Coffee Maker,3,4068.44,0.05,11595.05,9276.04,2319.01,Cash
+ORD00668,2024-11-10,C0052,West,Mumbai,Stationery,Notebook,2,121.43,0.2,194.29,157.86,36.43,Credit Card
+ORD00669,2024-12-01,C0016,East,Patna,Electronics,Headphones,3,2088.07,0.1,5637.79,4510.23,1127.56,UPI
+ORD00670,2024-02-18,C0217,South,Hyderabad,Electronics,Headphones,2,2102.8,0.0,4205.6,3028.03,1177.57,Cash
+ORD00671,2024-12-13,C0151,East,Kolkata,Stationery,Notebook,3,124.32,0.15,317.02,242.42,74.6,UPI
+ORD00672,2024-08-12,C0250,East,Bhubaneswar,Stationery,Notebook,1,110.7,0.05,105.16,71.95,33.21,Credit Card
+ORD00673,2024-08-20,C0045,West,Ahmedabad,Fashion,Running Shoes,4,3333.24,0.1,11999.66,9333.07,2666.59,Cash
+ORD00674,2024-02-04,C0209,Central,Indore,Furniture,Office Chair,1,6763.58,0.2,5410.86,5275.59,135.27,Credit Card
+ORD00675,2024-08-14,C0046,West,Pune,Furniture,Desk,3,9266.23,0.05,26408.76,22238.95,4169.81,UPI
+ORD00676,2024-09-21,C0047,Central,Indore,Home Appliances,Coffee Maker,4,4082.87,0.0,16331.48,12411.92,3919.56,Cash
+ORD00677,2024-07-30,C0027,East,Patna,Furniture,Office Chair,2,6242.05,0.2,9987.28,9737.6,249.68,Net Banking
+ORD00678,2024-01-31,C0089,South,Chennai,Electronics,Smartphone,3,24791.92,0.05,70656.97,62475.64,8181.33,Debit Card
+ORD00679,2024-07-09,C0115,South,Hyderabad,Electronics,Smartphone,1,23617.36,0.1,21255.62,19838.58,1417.04,UPI
+ORD00680,2024-12-07,C0090,East,Kolkata,Furniture,Office Chair,1,6470.03,0.0,6470.03,5046.62,1423.41,Debit Card
+ORD00681,2024-09-21,C0099,North,Jaipur,Electronics,Laptop,3,51683.62,0.0,155050.86,133343.74,21707.12,Net Banking
+ORD00682,2024-02-20,C0226,West,Mumbai,Stationery,Pen Set,4,243.62,0.15,828.31,584.69,243.62,Net Banking
+ORD00683,2024-12-16,C0213,East,Patna,Stationery,Pen Set,1,253.96,0.0,253.96,152.38,101.58,Net Banking
+ORD00684,2024-12-15,C0116,Central,Nagpur,Furniture,Office Chair,4,6876.36,0.05,26130.17,21454.24,4675.93,UPI
+ORD00685,2024-03-02,C0067,North,Chandigarh,Electronics,Laptop,1,54871.54,0.1,49384.39,47189.52,2194.87,UPI
+ORD00686,2024-10-19,C0042,North,Chandigarh,Electronics,Headphones,4,2117.8,0.15,7200.52,6099.26,1101.26,UPI
+ORD00687,2024-05-28,C0158,Central,Bhopal,Stationery,Notebook,1,124.76,0.2,99.81,81.09,18.72,Net Banking
+ORD00688,2024-08-04,C0228,North,Chandigarh,Electronics,Headphones,4,2297.37,0.2,7351.58,6616.43,735.15,Net Banking
+ORD00689,2024-06-11,C0053,South,Bengaluru,Electronics,Smartphone,1,23737.62,0.1,21363.86,19939.6,1424.26,Credit Card
+ORD00690,2024-10-12,C0068,West,Ahmedabad,Fashion,Backpack,1,1885.56,0.2,1508.45,1282.18,226.27,Debit Card
+ORD00691,2024-12-29,C0101,East,Kolkata,Electronics,Smartphone,1,24164.02,0.0,24164.02,20297.78,3866.24,Cash
+ORD00692,2024-10-17,C0093,Central,Indore,Electronics,Headphones,2,2183.24,0.0,4366.48,3143.87,1222.61,UPI
+ORD00693,2024-12-05,C0123,West,Mumbai,Furniture,Desk,3,9595.83,0.2,23029.99,23029.99,0.0,Credit Card
+ORD00694,2024-12-11,C0164,North,Delhi,Furniture,Office Chair,4,6739.93,0.05,25611.73,21028.58,4583.15,Debit Card
+ORD00695,2024-02-02,C0201,North,Chandigarh,Electronics,Smartphone,1,24066.02,0.1,21659.42,20215.46,1443.96,Net Banking
+ORD00696,2024-04-02,C0165,West,Pune,Furniture,Desk,2,9274.54,0.0,18549.08,14839.26,3709.82,Cash
+ORD00697,2024-09-20,C0095,West,Mumbai,Stationery,Notebook,3,132.24,0.15,337.21,257.87,79.34,Credit Card
+ORD00698,2024-08-03,C0120,West,Mumbai,Furniture,Desk,2,8909.15,0.15,15145.55,14254.64,890.91,Debit Card
+ORD00699,2024-01-19,C0039,South,Chennai,Home Appliances,Coffee Maker,3,3990.91,0.0,11972.73,9099.27,2873.46,UPI
+ORD00700,2024-02-04,C0106,North,Jaipur,Stationery,Notebook,2,122.43,0.2,195.89,159.16,36.73,Cash
+ORD00701,2024-07-08,C0210,South,Hyderabad,Electronics,Laptop,4,53386.58,0.15,181514.37,183649.84,-2135.47,Cash
+ORD00702,2024-08-12,C0226,West,Ahmedabad,Fashion,Running Shoes,3,3331.66,0.2,7995.98,6996.49,999.49,Credit Card
+ORD00703,2024-03-02,C0232,West,Pune,Electronics,Smartphone,2,24950.92,0.15,42416.56,41917.55,499.01,UPI
+ORD00704,2024-03-03,C0174,Central,Nagpur,Fashion,Backpack,4,1652.31,0.2,5287.39,4494.28,793.11,Cash
+ORD00705,2024-02-17,C0243,South,Bengaluru,Fashion,Running Shoes,1,3242.01,0.05,3079.91,2269.41,810.5,Credit Card
+ORD00706,2024-07-25,C0109,South,Bengaluru,Electronics,Headphones,1,2282.99,0.0,2282.99,1643.75,639.24,UPI
+ORD00707,2024-01-03,C0067,West,Mumbai,Electronics,Headphones,3,2136.03,0.2,5126.47,4613.82,512.65,Debit Card
+ORD00708,2024-07-27,C0102,North,Delhi,Stationery,Pen Set,2,251.28,0.2,402.05,301.54,100.51,Cash
+ORD00709,2024-06-22,C0235,East,Bhubaneswar,Fashion,Backpack,3,1817.83,0.15,4635.47,3708.37,927.1,UPI
+ORD00710,2024-06-19,C0029,Central,Nagpur,Fashion,Backpack,1,1868.32,0.15,1588.07,1270.46,317.61,Net Banking
+ORD00711,2024-09-04,C0150,South,Bengaluru,Home Appliances,Coffee Maker,1,4239.74,0.2,3391.79,3222.2,169.59,UPI
+ORD00712,2024-07-09,C0223,North,Jaipur,Electronics,Smartphone,3,24006.96,0.1,64818.79,60497.54,4321.25,Cash
+ORD00713,2024-09-22,C0168,East,Bhubaneswar,Furniture,Desk,1,9010.85,0.15,7659.22,7208.68,450.54,Net Banking
+ORD00714,2024-10-05,C0045,Central,Nagpur,Fashion,Running Shoes,3,3256.34,0.0,9769.02,6838.31,2930.71,Debit Card
+ORD00715,2024-12-01,C0175,West,Mumbai,Home Appliances,Coffee Maker,1,4033.87,0.2,3227.1,3065.74,161.36,Net Banking
+ORD00716,2024-10-18,C0013,North,Chandigarh,Stationery,Notebook,3,122.72,0.05,349.75,239.3,110.45,Net Banking
+ORD00717,2024-07-07,C0210,East,Bhubaneswar,Electronics,Laptop,4,52097.29,0.1,187550.24,179214.68,8335.56,Debit Card
+ORD00718,2024-06-28,C0249,East,Bhubaneswar,Fashion,Running Shoes,1,3186.65,0.0,3186.65,2230.65,956.0,Credit Card
+ORD00719,2024-03-27,C0069,South,Chennai,Fashion,Running Shoes,3,3179.99,0.1,8585.97,6677.98,1907.99,Net Banking
+ORD00720,2024-08-06,C0114,Central,Nagpur,Electronics,Smartphone,3,23416.92,0.05,66738.22,59010.64,7727.58,Credit Card
+ORD00721,2024-02-20,C0223,West,Ahmedabad,Fashion,Running Shoes,4,3342.56,0.2,10696.19,9359.17,1337.02,Debit Card
+ORD00722,2024-12-05,C0080,North,Jaipur,Electronics,Headphones,4,2241.29,0.0,8965.16,6454.92,2510.24,Cash
+ORD00723,2024-11-04,C0008,West,Mumbai,Fashion,Backpack,2,1785.1,0.2,2856.16,2427.74,428.42,Credit Card
+ORD00724,2024-02-13,C0009,South,Bengaluru,Electronics,Laptop,3,49147.74,0.05,140071.06,126801.17,13269.89,Net Banking
+ORD00725,2024-10-13,C0095,North,Chandigarh,Furniture,Office Chair,2,6381.16,0.1,11486.09,9954.61,1531.48,Net Banking
+ORD00726,2024-02-12,C0062,Central,Indore,Electronics,Smartphone,4,24631.51,0.0,98526.04,82761.87,15764.17,Debit Card
+ORD00727,2024-09-20,C0246,West,Ahmedabad,Fashion,Running Shoes,4,3467.34,0.05,13175.89,9708.55,3467.34,Net Banking
+ORD00728,2024-02-02,C0042,Central,Nagpur,Stationery,Notebook,4,115.38,0.1,415.37,299.99,115.38,Debit Card
+ORD00729,2024-06-27,C0013,North,Chandigarh,Electronics,Laptop,2,55272.88,0.15,93963.9,95069.35,-1105.45,Credit Card
+ORD00730,2024-08-28,C0174,Central,Bhopal,Furniture,Office Chair,3,7083.55,0.05,20188.12,16575.51,3612.61,Credit Card
+ORD00731,2024-09-23,C0006,East,Patna,Stationery,Pen Set,1,251.96,0.2,201.57,151.18,50.39,UPI
+ORD00732,2024-06-01,C0206,West,Mumbai,Electronics,Headphones,1,2200.15,0.2,1760.12,1584.11,176.01,UPI
+ORD00733,2024-12-02,C0183,South,Chennai,Home Appliances,Coffee Maker,1,3999.74,0.1,3599.77,3039.8,559.97,Debit Card
+ORD00734,2024-10-09,C0065,West,Pune,Stationery,Notebook,2,119.62,0.15,203.35,155.51,47.84,Credit Card
+ORD00735,2024-03-17,C0102,West,Pune,Fashion,Backpack,3,1808.51,0.2,4340.42,3689.36,651.06,Cash
+ORD00736,2024-09-01,C0144,North,Delhi,Fashion,Backpack,4,1828.35,0.1,6582.06,4973.11,1608.95,Cash
+ORD00737,2024-09-23,C0124,Central,Indore,Furniture,Desk,1,8963.0,0.0,8963.0,7170.4,1792.6,UPI
+ORD00738,2024-05-01,C0067,East,Bhubaneswar,Stationery,Notebook,4,124.15,0.1,446.94,322.79,124.15,Debit Card
+ORD00739,2024-09-26,C0231,South,Bengaluru,Fashion,Backpack,2,1754.26,0.05,3333.09,2385.79,947.3,UPI
+ORD00740,2024-11-23,C0185,Central,Indore,Stationery,Notebook,3,118.82,0.05,338.64,231.7,106.94,UPI
+ORD00741,2024-10-25,C0104,West,Pune,Furniture,Desk,2,9159.05,0.15,15570.38,14654.48,915.9,Net Banking
+ORD00742,2024-10-05,C0088,North,Jaipur,Home Appliances,Coffee Maker,1,4022.82,0.05,3821.68,3057.34,764.34,Credit Card
+ORD00743,2024-08-19,C0130,Central,Nagpur,Fashion,Running Shoes,3,3128.38,0.1,8446.63,6569.6,1877.03,Debit Card
+ORD00744,2024-04-08,C0076,South,Hyderabad,Fashion,Backpack,2,1840.33,0.05,3496.63,2502.85,993.78,UPI
+ORD00745,2024-10-17,C0196,West,Mumbai,Furniture,Desk,4,9582.44,0.2,30663.81,30663.81,0.0,Credit Card
+ORD00746,2024-05-12,C0091,East,Patna,Electronics,Smartphone,4,23881.23,0.05,90748.67,80240.93,10507.74,Credit Card
+ORD00747,2024-07-13,C0067,East,Bhubaneswar,Stationery,Notebook,2,117.75,0.1,211.95,153.08,58.87,Cash
+ORD00748,2024-04-24,C0014,East,Bhubaneswar,Electronics,Smartphone,4,22679.08,0.15,77108.87,76201.71,907.16,Cash
+ORD00749,2024-04-24,C0228,Central,Nagpur,Electronics,Smartphone,3,23553.22,0.15,60060.71,59354.11,706.6,Credit Card
+ORD00750,2024-02-27,C0077,Central,Bhopal,Stationery,Pen Set,4,239.07,0.2,765.02,573.77,191.25,Net Banking
+ORD00751,2024-12-16,C0088,North,Delhi,Electronics,Headphones,3,2164.14,0.05,6167.8,4674.54,1493.26,Net Banking
+ORD00752,2024-02-23,C0221,Central,Indore,Electronics,Headphones,3,2382.84,0.1,6433.67,5146.93,1286.74,Credit Card
+ORD00753,2024-02-01,C0081,North,Chandigarh,Stationery,Notebook,4,120.86,0.05,459.27,314.24,145.03,UPI
+ORD00754,2024-12-07,C0195,North,Chandigarh,Furniture,Desk,1,9124.96,0.05,8668.71,7299.97,1368.74,Credit Card
+ORD00755,2024-07-21,C0034,Central,Bhopal,Fashion,Running Shoes,2,3215.84,0.0,6431.68,4502.18,1929.5,Cash
+ORD00756,2024-06-08,C0110,West,Ahmedabad,Stationery,Pen Set,3,229.65,0.15,585.61,413.37,172.24,Net Banking
+ORD00757,2024-09-26,C0052,West,Mumbai,Electronics,Laptop,4,55463.29,0.2,177482.53,190793.72,-13311.19,Debit Card
+ORD00758,2024-05-19,C0005,North,Chandigarh,Fashion,Backpack,3,1771.43,0.05,5048.58,3613.72,1434.86,UPI
+ORD00759,2024-02-16,C0034,South,Bengaluru,Stationery,Notebook,1,124.3,0.1,111.87,80.8,31.07,UPI
+ORD00760,2024-09-23,C0043,West,Ahmedabad,Home Appliances,Coffee Maker,3,4076.47,0.1,11006.47,9294.35,1712.12,UPI
+ORD00761,2024-03-05,C0187,North,Chandigarh,Furniture,Desk,4,8743.32,0.15,29727.29,27978.62,1748.67,Cash
+ORD00762,2024-07-20,C0228,Central,Nagpur,Stationery,Notebook,4,122.69,0.15,417.15,318.99,98.16,Credit Card
+ORD00763,2024-12-12,C0043,East,Bhubaneswar,Stationery,Notebook,1,115.75,0.05,109.96,75.24,34.72,Net Banking
+ORD00764,2024-12-07,C0055,North,Delhi,Furniture,Office Chair,1,6830.13,0.05,6488.62,5327.5,1161.12,UPI
+ORD00765,2024-05-11,C0094,Central,Nagpur,Electronics,Headphones,3,2159.31,0.0,6477.93,4664.11,1813.82,UPI
+ORD00766,2024-10-11,C0160,West,Ahmedabad,Furniture,Desk,4,9701.59,0.2,31045.09,31045.09,0.0,UPI
+ORD00767,2024-08-11,C0013,Central,Bhopal,Electronics,Smartphone,2,24879.74,0.0,49759.48,41797.96,7961.52,UPI
+ORD00768,2024-06-23,C0141,West,Pune,Stationery,Pen Set,1,237.77,0.0,237.77,142.66,95.11,Debit Card
+ORD00769,2024-02-21,C0178,West,Ahmedabad,Electronics,Headphones,2,2348.07,0.05,4461.33,3381.22,1080.11,UPI
+ORD00770,2024-05-17,C0070,East,Bhubaneswar,Electronics,Smartphone,1,24946.98,0.2,19957.58,20955.46,-997.88,Cash
+ORD00771,2024-08-25,C0213,Central,Nagpur,Electronics,Headphones,1,2127.58,0.15,1808.44,1531.86,276.58,UPI
+ORD00772,2024-12-26,C0073,Central,Nagpur,Home Appliances,Coffee Maker,1,4024.05,0.0,4024.05,3058.28,965.77,UPI
+ORD00773,2024-01-02,C0052,North,Chandigarh,Furniture,Office Chair,1,6808.93,0.2,5447.14,5310.97,136.17,Debit Card
+ORD00774,2024-09-18,C0076,Central,Bhopal,Stationery,Notebook,4,119.62,0.15,406.71,311.01,95.7,Credit Card
+ORD00775,2024-11-04,C0177,North,Jaipur,Fashion,Running Shoes,2,3175.99,0.05,6034.38,4446.39,1587.99,Net Banking
+ORD00776,2024-12-13,C0172,East,Kolkata,Electronics,Laptop,3,49375.6,0.0,148126.8,127389.05,20737.75,UPI
+ORD00777,2024-06-03,C0244,North,Jaipur,Fashion,Running Shoes,2,3302.44,0.05,6274.64,4623.42,1651.22,UPI
+ORD00778,2024-02-13,C0165,Central,Bhopal,Electronics,Smartphone,2,22850.6,0.1,41131.08,38389.01,2742.07,Credit Card
+ORD00779,2024-04-08,C0013,West,Pune,Furniture,Desk,1,9227.43,0.15,7843.32,7381.94,461.38,UPI
+ORD00780,2024-11-06,C0206,South,Bengaluru,Furniture,Desk,1,9537.02,0.1,8583.32,7629.62,953.7,Debit Card
+ORD00781,2024-11-16,C0218,West,Ahmedabad,Electronics,Smartphone,2,25241.01,0.0,50482.02,42404.9,8077.12,UPI
+ORD00782,2024-08-20,C0092,North,Delhi,Electronics,Headphones,1,2239.01,0.1,2015.11,1612.09,403.02,Net Banking
+ORD00783,2024-02-14,C0209,Central,Indore,Electronics,Smartphone,3,24563.83,0.1,66322.34,61900.85,4421.49,Debit Card
+ORD00784,2024-02-14,C0247,South,Bengaluru,Stationery,Pen Set,2,243.22,0.15,413.47,291.86,121.61,Net Banking
+ORD00785,2024-06-23,C0167,East,Bhubaneswar,Fashion,Running Shoes,4,3235.15,0.15,10999.51,9058.42,1941.09,Credit Card
+ORD00786,2024-08-02,C0027,North,Delhi,Electronics,Laptop,1,51105.02,0.05,48549.77,43950.32,4599.45,Net Banking
+ORD00787,2024-01-12,C0047,Central,Indore,Home Appliances,Coffee Maker,4,3988.86,0.15,13562.12,12126.13,1435.99,Cash
+ORD00788,2024-09-07,C0221,West,Pune,Home Appliances,Coffee Maker,1,4011.18,0.0,4011.18,3048.5,962.68,Credit Card
+ORD00789,2024-07-17,C0113,West,Pune,Electronics,Smartphone,1,23524.86,0.15,19996.13,19760.88,235.25,UPI
+ORD00790,2024-01-05,C0181,North,Chandigarh,Stationery,Notebook,2,124.62,0.0,249.24,162.01,87.23,Cash
+ORD00791,2024-02-04,C0245,Central,Nagpur,Home Appliances,Coffee Maker,2,4345.38,0.05,8256.22,6604.98,1651.24,Debit Card
+ORD00792,2024-06-14,C0111,Central,Nagpur,Home Appliances,Coffee Maker,3,4425.41,0.0,13276.23,10089.93,3186.3,Credit Card
+ORD00793,2024-09-20,C0215,West,Pune,Stationery,Pen Set,1,250.62,0.05,238.09,150.37,87.72,Cash
+ORD00794,2024-10-28,C0130,Central,Bhopal,Electronics,Laptop,3,49859.32,0.05,142099.06,128637.05,13462.01,Net Banking
+ORD00795,2024-06-06,C0083,West,Mumbai,Electronics,Smartphone,3,23470.73,0.15,59850.36,59146.24,704.12,Credit Card
+ORD00796,2024-04-17,C0058,East,Bhubaneswar,Electronics,Laptop,3,50075.98,0.2,120182.35,129196.03,-9013.68,Cash
+ORD00797,2024-12-19,C0118,West,Pune,Furniture,Office Chair,4,6765.66,0.0,27062.64,21108.86,5953.78,Net Banking
+ORD00798,2024-06-16,C0115,Central,Indore,Electronics,Smartphone,2,22977.96,0.15,39062.53,38602.97,459.56,Debit Card
+ORD00799,2024-04-25,C0104,North,Chandigarh,Electronics,Laptop,4,50329.69,0.0,201318.76,173134.13,28184.63,Net Banking
+ORD00800,2024-06-10,C0212,North,Jaipur,Fashion,Backpack,1,1977.0,0.0,1977.0,1344.36,632.64,UPI
+ORD00801,2024-01-05,C0144,Central,Nagpur,Furniture,Desk,4,9396.6,0.2,30069.12,30069.12,0.0,Credit Card
+ORD00802,2024-04-20,C0210,West,Pune,Stationery,Notebook,1,118.1,0.0,118.1,76.77,41.33,Credit Card
+ORD00803,2024-07-07,C0154,West,Pune,Fashion,Backpack,1,1718.39,0.2,1374.71,1168.51,206.2,Net Banking
+ORD00804,2024-12-01,C0025,East,Patna,Fashion,Running Shoes,4,3391.08,0.0,13564.32,9495.02,4069.3,Credit Card
+ORD00805,2024-09-26,C0141,North,Chandigarh,Stationery,Notebook,1,121.25,0.1,109.12,78.81,30.31,Cash
+ORD00806,2024-10-12,C0230,East,Patna,Electronics,Smartphone,3,22868.69,0.0,68606.07,57629.1,10976.97,Credit Card
+ORD00807,2024-07-17,C0066,West,Mumbai,Stationery,Pen Set,4,240.19,0.0,960.76,576.46,384.3,Cash
+ORD00808,2024-02-10,C0056,South,Bengaluru,Electronics,Smartphone,3,25228.38,0.15,64332.37,63575.52,756.85,Net Banking
+ORD00809,2024-05-22,C0194,South,Hyderabad,Stationery,Notebook,1,120.4,0.0,120.4,78.26,42.14,Net Banking
+ORD00810,2024-12-29,C0198,North,Jaipur,Home Appliances,Coffee Maker,1,3750.38,0.0,3750.38,2850.29,900.09,Net Banking
+ORD00811,2024-01-17,C0035,West,Ahmedabad,Home Appliances,Coffee Maker,3,4198.69,0.2,10076.86,9573.01,503.85,Net Banking
+ORD00812,2024-11-16,C0240,North,Jaipur,Electronics,Laptop,4,54207.45,0.2,173463.84,186473.63,-13009.79,Net Banking
+ORD00813,2024-09-06,C0178,Central,Indore,Fashion,Backpack,4,1699.7,0.05,6458.86,4623.18,1835.68,Cash
+ORD00814,2024-04-13,C0100,South,Hyderabad,Electronics,Headphones,4,2223.22,0.0,8892.88,6402.87,2490.01,Cash
+ORD00815,2024-10-10,C0108,Central,Indore,Fashion,Backpack,2,1695.52,0.15,2882.38,2305.91,576.47,Cash
+ORD00816,2024-11-01,C0249,South,Chennai,Stationery,Pen Set,1,249.93,0.1,224.94,149.96,74.98,Debit Card
+ORD00817,2024-01-16,C0155,West,Mumbai,Electronics,Headphones,3,2176.84,0.15,5550.94,4701.97,848.97,Cash
+ORD00818,2024-02-08,C0183,East,Patna,Fashion,Backpack,2,1683.31,0.1,3029.96,2289.3,740.66,Cash
+ORD00819,2024-08-30,C0183,South,Bengaluru,Furniture,Office Chair,3,6722.1,0.2,16133.04,15729.71,403.33,Debit Card
+ORD00820,2024-12-30,C0129,East,Patna,Electronics,Headphones,1,2188.6,0.05,2079.17,1575.79,503.38,Cash
+ORD00821,2024-01-09,C0144,East,Patna,Electronics,Smartphone,1,23627.87,0.1,21265.08,19847.41,1417.67,Net Banking
+ORD00822,2024-08-30,C0074,Central,Nagpur,Stationery,Pen Set,4,249.65,0.2,798.88,599.16,199.72,Net Banking
+ORD00823,2024-02-19,C0098,North,Jaipur,Electronics,Smartphone,1,23744.28,0.0,23744.28,19945.2,3799.08,Credit Card
+ORD00824,2024-08-25,C0069,North,Jaipur,Electronics,Laptop,2,51254.44,0.05,97383.44,88157.64,9225.8,Credit Card
+ORD00825,2024-08-15,C0215,East,Patna,Furniture,Desk,2,8861.3,0.05,16836.47,14178.08,2658.39,UPI
+ORD00826,2024-02-03,C0092,East,Kolkata,Fashion,Backpack,4,1830.05,0.0,7320.2,4977.74,2342.46,Net Banking
+ORD00827,2024-09-05,C0191,North,Jaipur,Fashion,Backpack,4,1802.5,0.05,6849.5,4902.8,1946.7,Cash
+ORD00828,2024-11-23,C0178,West,Mumbai,Fashion,Backpack,3,1860.53,0.1,5023.43,3795.48,1227.95,UPI
+ORD00829,2024-11-11,C0248,West,Pune,Stationery,Pen Set,2,232.73,0.1,418.91,279.28,139.63,Cash
+ORD00830,2024-01-11,C0159,North,Delhi,Furniture,Desk,4,9591.04,0.05,36445.95,30691.33,5754.62,
+ORD00831,2024-03-30,C0140,South,Hyderabad,Stationery,Notebook,2,120.71,0.2,193.14,156.92,36.22,Cash
+ORD00832,2024-03-28,C0115,South,Hyderabad,Furniture,Office Chair,2,6690.01,0.1,12042.02,10436.42,1605.6,Credit Card
+ORD00833,2024-06-14,C0031,North,Delhi,Electronics,Headphones,4,2271.81,0.2,7269.79,6542.81,726.98,Net Banking
+ORD00834,2024-02-22,C0068,North,Chandigarh,Furniture,Desk,4,9660.92,0.2,30914.94,30914.94,0.0,Credit Card
+ORD00835,2024-11-07,C0085,South,Hyderabad,Furniture,Desk,2,8799.19,0.0,17598.38,14078.7,3519.68,Net Banking
+ORD00836,2024-10-10,C0153,South,Bengaluru,Electronics,Headphones,3,2259.23,0.1,6099.92,4879.94,1219.98,UPI
+ORD00837,2024-10-22,C0203,Central,Nagpur,Furniture,Desk,2,9714.32,0.15,16514.34,15542.91,971.43,Cash
+ORD00838,2024-03-13,C0135,Central,Indore,Electronics,Smartphone,1,23261.1,0.1,20934.99,19539.32,1395.67,Credit Card
+ORD00839,2024-01-06,C0041,South,Hyderabad,Electronics,Smartphone,1,24722.84,0.2,19778.27,20767.19,-988.92,Net Banking
+ORD00840,2024-11-28,C0090,Central,Nagpur,Stationery,Pen Set,2,263.64,0.0,527.28,316.37,210.91,Credit Card
+ORD00841,2024-04-15,C0093,South,Hyderabad,Stationery,Notebook,2,119.05,0.1,214.29,154.77,59.52,Debit Card
+ORD00842,2024-08-27,C0144,South,Hyderabad,Fashion,Backpack,4,1847.08,0.15,6280.07,5024.06,1256.01,UPI
+ORD00843,2024-11-27,C0062,North,Jaipur,Stationery,Notebook,4,115.31,0.15,392.05,299.81,92.24,Cash
+ORD00844,2024-01-14,C0098,Central,Bhopal,Electronics,Laptop,2,52754.6,0.1,94958.28,90737.91,4220.37,UPI
+ORD00845,2024-01-02,C0007,West,Pune,Fashion,Backpack,1,1805.54,0.1,1624.99,1227.77,397.22,Cash
+ORD00846,2024-01-02,C0125,East,Patna,Fashion,Backpack,3,1813.83,0.15,4625.27,3700.21,925.06,UPI
+ORD00847,2024-02-27,C0132,East,Patna,Furniture,Office Chair,2,7151.83,0.1,12873.29,11156.85,1716.44,UPI
+ORD00848,2024-01-19,C0002,North,Delhi,Fashion,Backpack,2,1743.26,0.2,2789.22,2370.83,418.39,UPI
+ORD00849,2024-10-26,C0214,South,Hyderabad,Furniture,Office Chair,2,6802.61,0.15,11564.44,10612.07,952.37,UPI
+ORD00850,2024-08-09,C0192,South,Hyderabad,Stationery,Pen Set,2,257.69,0.0,515.38,309.23,206.15,Credit Card
+ORD00851,2024-12-23,C0023,North,Chandigarh,Stationery,Notebook,3,114.5,0.0,343.5,223.28,120.22,UPI
+ORD00852,2024-10-19,C0019,North,Delhi,Furniture,Desk,4,8822.46,0.2,28231.87,28231.87,0.0,Cash
+ORD00853,2024-12-17,C0116,South,Chennai,Stationery,Pen Set,1,240.21,0.15,204.18,144.13,60.05,Net Banking
+ORD00854,2024-03-28,C0173,West,Pune,Electronics,Laptop,4,51300.12,0.15,174420.41,176472.41,-2052.0,UPI
+ORD00855,2024-04-15,C0194,Central,Bhopal,Home Appliances,Coffee Maker,4,4007.94,0.0,16031.76,12184.14,3847.62,Cash
+ORD00856,2024-11-06,C0238,North,Jaipur,Electronics,Smartphone,2,24194.28,0.1,43549.7,40646.39,2903.31,Cash
+ORD00857,2024-03-30,C0023,North,Chandigarh,Furniture,Desk,4,9723.48,0.2,31115.14,31115.14,0.0,Debit Card
+ORD00858,2024-01-21,C0122,West,Pune,Stationery,Pen Set,2,254.16,0.0,508.32,304.99,203.33,Credit Card
+ORD00859,2024-09-01,C0204,Central,Bhopal,Electronics,Headphones,4,2187.01,0.15,7435.83,6298.59,1137.24,Cash
+ORD00860,2024-10-19,C0174,East,Patna,Electronics,Headphones,3,2280.37,0.1,6157.0,4925.6,1231.4,Debit Card
+ORD00861,2024-12-19,C0032,North,Jaipur,Fashion,Backpack,1,1711.99,0.05,1626.39,1164.15,462.24,UPI
+ORD00862,2024-12-04,C0138,North,Jaipur,Home Appliances,Coffee Maker,1,4194.08,0.15,3564.97,3187.5,377.47,Cash
+ORD00863,2024-02-13,C0055,North,Chandigarh,Furniture,Office Chair,3,7136.18,0.1,19267.69,16698.66,2569.03,Net Banking
+ORD00864,2024-10-08,C0057,Central,Bhopal,Electronics,Headphones,2,2278.86,0.05,4329.83,3281.56,1048.27,Cash
+ORD00865,2024-11-04,C0172,East,Kolkata,Electronics,Smartphone,3,24132.08,0.05,68776.43,60812.84,7963.59,Cash
+ORD00866,2024-09-11,C0019,North,Jaipur,Fashion,Running Shoes,4,3176.59,0.2,10165.09,8894.45,1270.64,Debit Card
+ORD00867,2024-10-26,C0186,North,Chandigarh,Electronics,Smartphone,3,23688.55,0.05,67512.37,59695.15,7817.22,Cash
+ORD00868,2024-11-01,C0172,West,Pune,Stationery,Notebook,4,120.99,0.05,459.76,314.57,145.19,
+ORD00869,2024-06-11,C0231,North,Chandigarh,Home Appliances,Coffee Maker,4,4019.38,0.0,16077.52,12218.92,3858.6,Credit Card
+ORD00870,2024-01-15,C0158,East,Bhubaneswar,Fashion,Running Shoes,1,3130.99,0.1,2817.89,2191.69,626.2,Debit Card
+ORD00871,2024-06-15,C0094,Central,Bhopal,Home Appliances,Coffee Maker,1,3947.25,0.2,3157.8,2999.91,157.89,Debit Card
+ORD00872,2024-03-14,C0064,West,Mumbai,Electronics,Laptop,3,48672.32,0.1,131415.26,125574.59,5840.67,Credit Card
+ORD00873,2024-02-11,C0174,West,Pune,Stationery,Notebook,3,127.6,0.05,363.66,248.82,114.84,Debit Card
+ORD00874,2024-02-15,C0199,West,Pune,Fashion,Running Shoes,2,3359.64,0.1,6047.35,4703.5,1343.85,Debit Card
+ORD00875,2024-09-11,C0166,West,Ahmedabad,Electronics,Smartphone,3,24608.88,0.05,70135.31,62014.38,8120.93,Cash
+ORD00876,2024-07-03,C0051,North,Chandigarh,Electronics,Headphones,1,2309.5,0.2,1847.6,1662.84,184.76,Debit Card
+ORD00877,2024-07-16,C0218,North,Jaipur,Electronics,Smartphone,2,24085.22,0.0,48170.44,40463.17,7707.27,Cash
+ORD00878,2024-09-28,C0197,North,Jaipur,Home Appliances,Coffee Maker,3,3811.87,0.15,9720.27,8691.06,1029.21,Cash
+ORD00879,2024-07-19,C0140,South,Bengaluru,Fashion,Backpack,3,1733.0,0.1,4679.1,3535.32,1143.78,Cash
+ORD00880,2024-08-17,C0101,West,Ahmedabad,Electronics,Headphones,3,2215.37,0.1,5981.5,4785.2,1196.3,Credit Card
+ORD00881,2024-02-01,C0119,Central,Nagpur,Furniture,Desk,3,9680.5,0.05,27589.42,23233.2,4356.22,Cash
+ORD00882,2024-11-06,C0129,Central,Bhopal,Stationery,Pen Set,4,258.96,0.1,932.26,621.5,310.76,UPI
+ORD00883,2024-06-12,C0036,South,Hyderabad,Electronics,Headphones,4,2112.46,0.2,6759.87,6083.88,675.99,Net Banking
+ORD00884,2024-02-26,C0169,South,Bengaluru,Home Appliances,Coffee Maker,2,3790.61,0.2,6064.98,5761.73,303.25,Credit Card
+ORD00885,2024-10-23,C0195,West,Pune,Electronics,Laptop,1,50941.5,0.05,48394.42,43809.69,4584.73,Net Banking
+ORD00886,2024-09-25,C0060,South,Bengaluru,Furniture,Desk,1,8984.29,0.1,8085.86,7187.43,898.43,UPI
+ORD00887,2024-01-20,C0121,South,Hyderabad,Stationery,Notebook,1,118.11,0.15,100.39,76.77,23.62,Net Banking
+ORD00888,2024-03-11,C0181,North,Delhi,Stationery,Notebook,2,115.48,0.0,230.96,150.12,80.84,Cash
+ORD00889,2024-01-06,C0140,East,Patna,Furniture,Desk,3,9856.21,0.2,23654.9,23654.9,0.0,Cash
+ORD00890,2024-04-08,C0151,South,Chennai,Stationery,Pen Set,4,255.28,0.1,919.01,612.67,306.34,UPI
+ORD00891,2024-02-06,C0133,Central,Indore,Stationery,Pen Set,3,255.42,0.05,727.95,459.76,268.19,Net Banking
+ORD00892,2024-09-16,C0228,East,Bhubaneswar,Fashion,Running Shoes,1,3069.98,0.15,2609.48,2148.99,460.49,Cash
+ORD00893,2024-07-09,C0043,North,Jaipur,Electronics,Headphones,3,2211.34,0.15,5638.92,4776.49,862.43,Credit Card
+ORD00894,2024-12-23,C0039,North,Jaipur,Furniture,Desk,1,9343.78,0.05,8876.59,7475.02,1401.57,Credit Card
+ORD00895,2024-09-30,C0170,South,Chennai,Home Appliances,Coffee Maker,1,3988.01,0.0,3988.01,3030.89,957.12,Credit Card
+ORD00896,2024-08-11,C0173,West,Pune,Electronics,Smartphone,4,24428.25,0.15,83056.05,82078.92,977.13,Net Banking
+ORD00897,2024-07-04,C0166,West,Mumbai,Home Appliances,Coffee Maker,4,3681.39,0.05,13989.28,11191.43,2797.85,Net Banking
+ORD00898,2024-01-20,C0147,North,Delhi,Electronics,Laptop,1,54166.36,0.05,51458.04,46583.07,4874.97,Cash
+ORD00899,2024-01-26,C0229,South,Bengaluru,Fashion,Backpack,4,1761.19,0.0,7044.76,4790.44,2254.32,Cash
+ORD00900,2024-08-12,C0237,South,Bengaluru,Electronics,Headphones,3,2278.95,0.1,6153.16,4922.53,1230.63,Credit Card
+ORD00901,2024-01-02,C0164,Central,Indore,Home Appliances,Coffee Maker,3,3889.6,0.2,9335.04,8868.29,466.75,UPI
+ORD00902,2024-01-16,C0156,East,Kolkata,Furniture,Office Chair,1,6539.69,0.15,5558.74,5100.96,457.78,Net Banking
+ORD00903,2024-03-20,C0154,West,Mumbai,Furniture,Office Chair,3,6342.68,0.15,16173.83,14841.87,1331.96,Credit Card
+ORD00904,2024-11-18,C0068,Central,Bhopal,Home Appliances,Coffee Maker,3,4262.01,0.2,10228.82,9717.38,511.44,Credit Card
+ORD00905,2024-06-16,C0018,East,Bhubaneswar,Home Appliances,Coffee Maker,3,3928.89,0.2,9429.34,8957.87,471.47,Credit Card
+ORD00906,2024-09-15,C0005,West,Pune,Electronics,Headphones,3,2155.1,0.0,6465.3,4655.02,1810.28,Credit Card
+ORD00907,2024-05-30,C0156,Central,Nagpur,Stationery,Pen Set,1,257.58,0.05,244.7,154.55,90.15,UPI
+ORD00908,2024-03-04,C0010,South,Chennai,Home Appliances,Coffee Maker,3,4205.1,0.2,10092.24,9587.63,504.61,Cash
+ORD00909,2024-05-15,C0169,Central,Bhopal,Electronics,Smartphone,2,23660.98,0.15,40223.67,39750.45,473.22,Credit Card
+ORD00910,2024-02-03,C0134,Central,Nagpur,Electronics,Laptop,1,50429.0,0.15,42864.65,43368.94,-504.29,Net Banking
+ORD00911,2024-10-08,C0059,East,Kolkata,Fashion,Backpack,3,1714.94,0.15,4373.1,3498.48,874.62,Net Banking
+ORD00912,2024-03-07,C0026,West,Pune,Home Appliances,Coffee Maker,3,4330.21,0.2,10392.5,9872.88,519.62,Net Banking
+ORD00913,2024-05-17,C0233,South,Chennai,Fashion,Running Shoes,3,3069.86,0.05,8749.1,6446.71,2302.39,UPI
+ORD00914,2024-12-23,C0066,East,Patna,Fashion,Backpack,2,1757.33,0.15,2987.46,2389.97,597.49,Credit Card
+ORD00915,2024-08-04,C0134,North,,Electronics,Laptop,3,49680.19,0.2,119232.46,128174.89,-8942.43,UPI
+ORD00916,2024-06-16,C0177,Central,Bhopal,Stationery,Pen Set,3,250.83,0.05,714.87,451.49,263.38,Debit Card
+ORD00917,2024-07-17,C0110,West,Pune,Electronics,Smartphone,1,22168.49,0.05,21060.07,18621.53,2438.54,Cash
+ORD00918,2024-10-13,C0145,East,Bhubaneswar,Fashion,Backpack,3,1776.08,0.15,4529.0,3623.2,905.8,Debit Card
+ORD00919,2024-04-02,C0106,Central,Indore,Stationery,Pen Set,2,243.42,0.05,462.5,292.1,170.4,Cash
+ORD00920,2024-08-20,C0144,Central,Indore,Electronics,Headphones,1,2130.0,0.1,1917.0,1533.6,383.4,Cash
+ORD00921,2024-11-14,C0089,West,Pune,Furniture,Desk,2,10165.32,0.2,16264.51,16264.51,0.0,Net Banking
+ORD00922,2024-07-27,C0115,South,Hyderabad,Electronics,Smartphone,1,24047.39,0.05,22845.02,20199.81,2645.21,Credit Card
+ORD00923,2024-06-11,C0202,North,Delhi,Fashion,Backpack,1,1688.09,0.15,1434.88,1147.9,286.98,Debit Card
+ORD00924,2024-02-22,C0100,Central,Nagpur,Electronics,Laptop,2,50809.79,0.05,96538.6,87392.84,9145.76,UPI
+ORD00925,2024-03-31,C0112,North,Delhi,Fashion,Running Shoes,3,3085.25,0.2,7404.6,6479.02,925.58,UPI
+ORD00926,2024-12-11,C0021,North,Chandigarh,Furniture,Office Chair,3,7016.12,0.1,18943.52,16417.72,2525.8,Cash
+ORD00927,2024-07-16,C0158,North,Jaipur,Stationery,Pen Set,4,247.49,0.15,841.47,593.98,247.49,Cash
+ORD00928,2024-04-19,C0243,East,Patna,Home Appliances,Coffee Maker,4,4015.9,0.0,16063.6,12208.34,3855.26,Credit Card
+ORD00929,2024-06-01,C0218,West,Pune,Electronics,Laptop,2,50834.31,0.05,96585.19,87435.01,9150.18,Cash
+ORD00930,2024-07-29,C0131,East,Kolkata,Electronics,Laptop,4,51506.97,0.2,164822.3,177183.98,-12361.68,Cash
+ORD00931,2024-07-15,C0093,South,Hyderabad,Electronics,Headphones,2,2143.45,0.0,4286.9,3086.57,1200.33,Credit Card
+ORD00932,2024-09-12,C0200,North,Delhi,Electronics,Smartphone,1,24407.48,0.1,21966.73,20502.28,1464.45,Net Banking
+ORD00933,2024-04-03,C0151,East,Patna,Stationery,Pen Set,3,249.22,0.15,635.51,448.6,186.91,Credit Card
+ORD00934,2024-08-24,C0141,Central,Bhopal,Electronics,Smartphone,2,23638.41,0.0,47276.82,39712.53,7564.29,Debit Card
+ORD00935,2024-06-10,C0247,Central,Nagpur,Stationery,Notebook,3,119.01,0.1,321.33,232.07,89.26,Debit Card
+ORD00936,2024-12-09,C0239,South,Hyderabad,Furniture,Office Chair,2,6727.01,0.15,11435.92,10494.14,941.78,Net Banking
+ORD00937,2024-02-27,C0105,Central,Bhopal,Furniture,Desk,2,10064.12,0.05,19121.83,16102.59,3019.24,Cash
+ORD00938,2024-02-24,C0076,North,Jaipur,Electronics,Smartphone,1,22874.1,0.2,18299.28,19214.24,-914.96,Debit Card
+ORD00939,2024-06-17,C0209,North,Jaipur,Furniture,Desk,2,8870.52,0.2,14192.83,14192.83,0.0,Cash
+ORD00940,2024-07-04,C0145,East,Patna,Fashion,Running Shoes,3,3224.33,0.15,8222.04,6771.09,1450.95,Net Banking
+ORD00941,2024-09-09,C0230,South,Chennai,Fashion,Running Shoes,2,3254.73,0.15,5533.04,4556.62,976.42,Cash
+ORD00942,2024-05-27,C0018,North,Chandigarh,Electronics,Smartphone,1,24143.33,0.1,21729.0,20280.4,1448.6,Net Banking
+ORD00943,2024-11-29,C0106,South,Hyderabad,Furniture,Office Chair,4,6807.39,0.1,24506.6,21239.06,3267.54,Debit Card
+ORD00944,2024-06-22,C0064,Central,Nagpur,Electronics,Laptop,4,51541.25,0.1,185548.5,177301.9,8246.6,Debit Card
+ORD00945,2024-02-17,C0142,North,Chandigarh,Stationery,Notebook,1,118.78,0.0,118.78,77.21,41.57,Credit Card
+ORD00946,2024-02-13,C0229,West,Pune,Stationery,Notebook,3,120.83,0.05,344.37,235.62,108.75,Cash
+ORD00947,2024-12-21,C0189,East,Kolkata,Furniture,Office Chair,4,6608.1,0.15,22467.54,20617.27,1850.27,Credit Card
+ORD00948,2024-02-18,C0053,South,Hyderabad,Furniture,Office Chair,2,6476.26,0.1,11657.27,10102.97,1554.3,Credit Card
+ORD00949,2024-12-11,C0040,South,Bengaluru,Home Appliances,Coffee Maker,1,4178.25,0.1,3760.43,3175.47,584.96,UPI
+ORD00950,2024-04-11,C0002,North,Delhi,Fashion,Running Shoes,4,3225.95,0.2,10323.04,9032.66,1290.38,Cash
+ORD00951,2024-02-04,C0081,North,Chandigarh,Stationery,Notebook,4,120.37,0.2,385.18,312.96,72.22,Net Banking
+ORD00952,2024-04-21,C0196,Central,Indore,Fashion,Running Shoes,3,3243.91,0.05,9245.14,6812.21,2432.93,Cash
+ORD00953,2024-08-12,C0033,East,Bhubaneswar,Furniture,Office Chair,4,6778.21,0.2,21690.27,21148.02,542.25,UPI
+ORD00954,2024-06-05,C0009,Central,Indore,Fashion,Running Shoes,4,3140.55,0.2,10049.76,8793.54,1256.22,Cash
+ORD00955,2024-10-13,C0250,East,Bhubaneswar,Electronics,Headphones,4,2165.2,0.15,7361.68,6235.78,1125.9,UPI
+ORD00956,2024-08-11,C0004,Central,Indore,Stationery,Notebook,4,117.2,0.0,468.8,304.72,164.08,Credit Card
+ORD00957,2024-05-26,C0093,West,Ahmedabad,Electronics,Smartphone,4,24211.56,0.1,87161.62,81350.84,5810.78,Cash
+ORD00958,2024-08-19,C0061,East,Kolkata,Fashion,Backpack,3,1711.5,0.1,4621.05,3491.46,1129.59,Debit Card
+ORD00959,2024-12-20,C0048,West,Ahmedabad,Stationery,Notebook,1,119.6,0.1,107.64,77.74,29.9,Net Banking
+ORD00960,2024-05-30,C0094,West,Mumbai,Stationery,Pen Set,4,240.28,0.1,865.01,576.67,288.34,Net Banking
+ORD00961,2024-02-26,C0034,East,Bhubaneswar,Electronics,Headphones,1,2248.18,0.2,1798.54,1618.69,179.85,Cash
+ORD00962,2024-05-29,C0143,South,Bengaluru,Furniture,Desk,4,9079.54,0.05,34502.25,29054.53,5447.72,Net Banking
+ORD00963,2024-11-02,C0122,West,Mumbai,Electronics,Headphones,1,2250.73,0.05,2138.19,1620.53,517.66,UPI
+ORD00964,2024-03-20,C0229,South,Chennai,Fashion,Running Shoes,4,3198.86,0.05,12155.67,8956.81,3198.86,Cash
+ORD00965,2024-12-12,C0077,Central,Nagpur,Stationery,Notebook,3,120.67,0.15,307.71,235.31,72.4,Debit Card
+ORD00966,2024-08-02,C0026,Central,Nagpur,Electronics,Laptop,4,51948.89,0.15,176626.23,178704.18,-2077.95,Credit Card
+ORD00967,2024-08-07,C0215,North,Delhi,Furniture,Desk,1,9693.47,0.15,8239.45,7754.78,484.67,UPI
+ORD00968,2024-04-25,C0093,West,Ahmedabad,Stationery,Notebook,1,122.0,0.1,109.8,79.3,30.5,Debit Card
+ORD00969,2024-12-01,C0006,Central,Nagpur,Furniture,Desk,3,9237.33,0.1,24940.79,22169.59,2771.2,Net Banking
+ORD00970,2024-01-14,C0148,North,Chandigarh,Home Appliances,Coffee Maker,3,4118.64,0.05,11738.12,9390.5,2347.62,Cash
+ORD00971,2024-04-19,C0084,Central,Bhopal,Furniture,Desk,4,9056.62,0.1,32603.83,28981.18,3622.65,Cash
+ORD00972,2024-06-01,C0098,West,Ahmedabad,Fashion,Running Shoes,3,3035.16,0.0,9105.48,6373.84,2731.64,Cash
+ORD00973,2024-06-23,C0164,East,Bhubaneswar,Electronics,Headphones,1,1999.65,0.05,1899.67,1439.75,459.92,Debit Card
+ORD00974,2024-06-22,C0104,West,Ahmedabad,Home Appliances,Coffee Maker,2,4129.48,0.2,6607.17,6276.81,330.36,UPI
+ORD00975,2024-02-23,C0081,North,Delhi,Stationery,Notebook,2,125.49,0.05,238.43,163.14,75.29,Debit Card
+ORD00976,2024-03-23,C0166,East,Patna,Furniture,Desk,3,9335.92,0.2,22406.21,22406.21,0.0,Net Banking
+ORD00977,2024-02-04,C0134,East,Bhubaneswar,Stationery,Notebook,3,118.33,0.2,283.99,230.74,53.25,Net Banking
+ORD00978,2024-07-27,C0033,West,Mumbai,Electronics,Headphones,2,2208.76,0.0,4417.52,3180.61,1236.91,Credit Card
+ORD00979,2024-05-08,C0043,East,Patna,Electronics,Smartphone,3,23611.45,0.05,67292.63,59500.85,7791.78,Net Banking
+ORD00980,2024-07-25,C0141,North,Delhi,Electronics,Smartphone,1,24837.11,0.15,21111.54,20863.17,248.37,UPI
+ORD00981,2024-08-03,C0027,North,Chandigarh,Fashion,Backpack,3,1818.56,0.0,5455.68,3709.86,1745.82,Debit Card
+ORD00982,2024-09-13,C0080,Central,Bhopal,Electronics,Smartphone,3,24775.02,0.15,63176.3,62433.05,743.25,Credit Card
+ORD00983,2024-07-18,C0161,South,Hyderabad,Furniture,Desk,2,10137.22,0.15,17233.27,16219.55,1013.72,Credit Card
+ORD00984,2024-08-24,C0009,South,Hyderabad,Electronics,Headphones,2,2141.22,0.0,4282.44,3083.36,1199.08,Debit Card
+ORD00985,2024-08-02,C0240,East,Bhubaneswar,Fashion,Running Shoes,3,3088.63,0.2,7412.71,6486.12,926.59,Debit Card
+ORD00986,2024-08-26,C0046,Central,Indore,Electronics,Headphones,2,2250.85,0.2,3601.36,3241.22,360.14,Cash
+ORD00987,2024-08-13,C0135,Central,Indore,Home Appliances,Coffee Maker,2,4114.67,0.15,6994.94,6254.3,740.64,Cash
+ORD00988,2024-04-25,C0059,East,Bhubaneswar,Fashion,Running Shoes,1,3074.23,0.2,2459.38,2151.96,307.42,UPI
+ORD00989,2024-03-30,C0067,West,Pune,Stationery,Notebook,3,114.86,0.15,292.89,223.98,68.91,Credit Card
+ORD00990,2024-10-14,C0209,East,Kolkata,Electronics,Laptop,1,54109.29,0.2,43287.43,46533.99,-3246.56,Credit Card
+ORD00991,2024-05-05,C0003,East,Bhubaneswar,Fashion,Running Shoes,4,3241.04,0.2,10371.33,9074.91,1296.42,Net Banking
+ORD00992,2024-07-19,C0205,West,Pune,Electronics,Laptop,1,53061.26,0.15,45102.07,45632.68,-530.61,Debit Card
+ORD00993,2024-03-12,C0096,Central,Bhopal,Electronics,Laptop,4,48705.41,0.2,155857.31,167546.61,-11689.3,Credit Card
+ORD00994,2024-06-06,C0064,West,Ahmedabad,Stationery,Pen Set,4,244.73,0.15,832.08,587.35,244.73,Credit Card
+ORD00995,2024-07-12,C0021,West,Pune,Furniture,Office Chair,2,6455.61,0.1,11620.1,10070.75,1549.35,Net Banking
+ORD00996,2024-08-16,C0073,South,Hyderabad,Home Appliances,Coffee Maker,3,4347.16,0.1,11737.33,9911.52,1825.81,Cash
+ORD00997,2024-07-11,C0047,East,Bhubaneswar,Furniture,Office Chair,3,6890.37,0.0,20671.11,16123.47,4547.64,Credit Card
+ORD00998,2024-05-11,C0116,East,Kolkata,Fashion,Running Shoes,1,3165.39,0.2,2532.31,2215.77,316.54,Debit Card
+ORD00999,2024-12-17,C0005,Central,Indore,Furniture,Office Chair,4,7029.56,0.1,25306.42,21932.23,3374.19,Credit Card
+ORD01000,2024-07-06,C0249,North,Jaipur,Electronics,Laptop,1,51941.15,0.05,49344.09,44669.39,4674.7,UPI
+ORD01001,2024-10-22,C0187,East,Bhubaneswar,Electronics,Headphones,1,2184.91,0.15,1857.17,1573.14,284.03,UPI
+ORD01002,2024-09-25,C0127,South,Bengaluru,Electronics,Headphones,4,2173.65,0.0,8694.6,6260.11,2434.49,Credit Card
+ORD01003,2024-07-22,C0096,East,Bhubaneswar,Furniture,Desk,4,8842.4,0.15,30064.16,28295.68,1768.48,Net Banking
+ORD01004,2024-11-19,C0015,North,Chandigarh,Electronics,Smartphone,1,23780.29,0.05,22591.28,19975.44,2615.84,Debit Card
+ORD01005,2024-02-16,C0047,West,Mumbai,Fashion,Backpack,4,1763.86,0.15,5997.12,4797.7,1199.42,Credit Card
+ORD01006,2024-12-02,C0250,East,Bhubaneswar,Electronics,Laptop,1,49659.24,0.0,49659.24,42706.95,6952.29,Credit Card
+ORD01007,2024-11-06,C0051,West,Pune,Furniture,Office Chair,4,6812.79,0.0,27251.16,21255.9,5995.26,Net Banking
+ORD01008,2024-07-02,C0100,North,Jaipur,Furniture,Office Chair,2,6286.87,0.15,10687.68,9807.52,880.16,Debit Card
+ORD01009,2024-09-24,C0134,East,Kolkata,Electronics,Laptop,2,52741.22,0.2,84385.95,90714.9,-6328.95,UPI
+ORD01010,2024-07-08,C0093,East,Bhubaneswar,Furniture,Desk,2,9628.7,0.05,18294.53,15405.92,2888.61,UPI
+ORD01011,2024-04-08,C0084,South,Bengaluru,Furniture,Office Chair,1,6837.71,0.15,5812.05,5333.41,478.64,UPI
+ORD01012,2024-10-18,C0102,South,Chennai,Home Appliances,Coffee Maker,1,4246.72,0.0,4246.72,3227.51,1019.21,Credit Card
+ORD01013,2024-03-30,C0177,North,Delhi,Home Appliances,Coffee Maker,2,4086.33,0.15,6946.76,6211.22,735.54,Cash
+ORD01014,2024-04-24,C0041,South,Chennai,Electronics,Smartphone,4,23606.9,0.05,89706.22,79319.18,10387.04,Net Banking
+ORD01015,2024-07-08,C0239,North,Jaipur,Home Appliances,Coffee Maker,4,4167.13,0.1,15001.67,12668.08,2333.59,UPI
+ORD01016,2024-11-01,C0203,North,Chandigarh,Electronics,Headphones,2,2215.02,0.2,3544.03,3189.63,354.4,
+ORD01017,2024-05-20,C0143,South,Chennai,Furniture,Office Chair,3,6831.39,0.1,18444.75,15985.45,2459.3,Debit Card
+ORD01018,2024-06-29,C0177,West,Ahmedabad,Furniture,Office Chair,4,6994.87,0.0,27979.48,21823.99,6155.49,Net Banking
+ORD01019,2024-01-16,C0231,East,,Electronics,Headphones,1,2260.42,0.1,2034.38,1627.5,406.88,UPI
+ORD01020,2024-02-12,C0076,West,Ahmedabad,Fashion,Running Shoes,4,3297.53,0.2,10552.1,9233.08,1319.02,Cash
+ORD01021,2024-01-21,C0140,West,Mumbai,Home Appliances,Coffee Maker,1,3840.53,0.05,3648.5,2918.8,729.7,Debit Card
+ORD01022,2024-01-27,C0223,East,Patna,Fashion,Running Shoes,4,3372.87,0.1,12142.33,9444.04,2698.29,Cash
+ORD01023,2024-11-13,C0040,Central,Bhopal,Electronics,Smartphone,2,22559.83,0.2,36095.73,37900.51,-1804.78,Net Banking
+ORD01024,2024-11-03,C0117,East,Bhubaneswar,Fashion,Backpack,4,1755.03,0.1,6318.11,4773.68,1544.43,UPI
+ORD01025,2024-10-26,C0159,Central,Indore,Electronics,Headphones,1,2178.46,0.0,2178.46,1568.49,609.97,Debit Card
+ORD01026,2024-01-21,C0169,Central,Bhopal,Stationery,Notebook,1,117.85,0.0,117.85,76.6,41.25,Cash
+ORD01027,2024-01-29,C0197,West,Mumbai,Fashion,Backpack,4,1734.02,0.15,5895.67,4716.53,1179.14,Cash
+ORD01028,2024-04-12,C0105,South,Hyderabad,Furniture,Desk,3,9234.61,0.1,24933.45,22163.06,2770.39,Debit Card
+ORD01029,2024-07-25,C0012,North,Delhi,Fashion,Backpack,4,1824.6,0.0,7298.4,4962.91,2335.49,Credit Card
+ORD01030,2024-05-01,C0125,South,Bengaluru,Furniture,Office Chair,2,6918.13,0.0,13836.26,10792.28,3043.98,Credit Card
+ORD01031,2024-06-26,C0169,North,Delhi,Home Appliances,Coffee Maker,3,4128.5,0.15,10527.67,9412.98,1114.69,Net Banking
+ORD01032,2024-03-04,C0013,Central,Nagpur,Home Appliances,Coffee Maker,2,4170.23,0.1,7506.41,6338.75,1167.66,Debit Card
+ORD01033,2024-09-23,C0239,South,Hyderabad,Electronics,Smartphone,4,24052.67,0.0,96210.68,80816.97,15393.71,Credit Card
+ORD01034,2024-04-24,C0093,West,Mumbai,Fashion,Running Shoes,2,3212.04,0.0,6424.08,4496.86,1927.22,Cash
+ORD01035,2024-01-25,C0069,West,Pune,Electronics,Laptop,4,53406.02,0.2,170899.26,183716.71,-12817.45,Cash
+ORD01036,2024-09-28,C0020,North,Jaipur,Electronics,Smartphone,4,24466.32,0.1,88078.75,82206.84,5871.91,Credit Card
+ORD01037,2024-11-25,C0137,Central,Bhopal,Electronics,Smartphone,3,23320.33,0.05,66462.94,58767.23,7695.71,Net Banking
+ORD01038,2024-01-06,C0146,South,Bengaluru,Fashion,Backpack,3,1804.26,0.05,5142.14,3680.69,1461.45,Credit Card
+ORD01039,2024-06-08,C0192,Central,Nagpur,Fashion,Backpack,2,1812.17,0.15,3080.69,2464.55,616.14,UPI
+ORD01040,2024-10-28,C0227,Central,Indore,Fashion,Running Shoes,3,3447.13,0.15,8790.18,7238.97,1551.21,UPI
+ORD01041,2024-09-14,C0130,South,Bengaluru,Fashion,Backpack,3,1826.6,0.15,4657.83,3726.26,931.57,Debit Card
+ORD01042,2024-11-08,C0239,South,Hyderabad,Home Appliances,Coffee Maker,3,4253.32,0.15,10845.97,9697.57,1148.4,Debit Card
+ORD01043,2024-05-31,C0106,East,Patna,Stationery,Notebook,4,129.82,0.1,467.35,337.53,129.82,Net Banking
+ORD01044,2024-05-15,C0140,East,Patna,Furniture,Office Chair,2,6710.03,0.2,10736.05,10467.65,268.4,Credit Card
+ORD01045,2024-09-15,C0247,West,Ahmedabad,Furniture,Desk,2,9234.4,0.1,16621.92,14775.04,1846.88,Net Banking
+ORD01046,2024-02-26,C0073,West,Pune,Electronics,Laptop,4,51360.22,0.0,205440.88,176679.16,28761.72,Cash
+ORD01047,2024-03-28,C0002,North,Jaipur,Electronics,Headphones,4,2265.17,0.1,8154.61,6523.69,1630.92,Debit Card
+ORD01048,2024-08-07,C0198,South,Bengaluru,Stationery,Notebook,3,121.34,0.0,364.02,236.61,127.41,Debit Card
+ORD01049,2024-08-31,C0238,Central,Nagpur,Fashion,Backpack,2,1794.02,0.2,2870.43,2439.87,430.56,Cash
+ORD01050,2024-02-13,C0092,South,Bengaluru,Electronics,Laptop,3,51395.45,0.15,131058.4,132600.26,-1541.86,Credit Card
+ORD01051,2024-07-04,C0064,South,Chennai,Stationery,Notebook,4,121.66,0.2,389.31,316.32,72.99,Credit Card
+ORD01052,2024-05-13,C0103,East,Bhubaneswar,Electronics,Smartphone,1,23395.64,0.2,18716.51,19652.34,-935.83,Cash
+ORD01053,2024-07-02,C0203,South,Hyderabad,Electronics,Smartphone,2,23208.15,0.1,41774.67,38989.69,2784.98,Net Banking
+ORD01054,2024-12-15,C0153,South,Chennai,Home Appliances,Coffee Maker,1,4234.4,0.0,4234.4,3218.14,1016.26,Debit Card
+ORD01055,2024-01-28,C0021,North,Jaipur,Home Appliances,Coffee Maker,1,4118.28,0.15,3500.54,3129.89,370.65,UPI
+ORD01056,2024-12-29,C0239,East,Bhubaneswar,Stationery,Pen Set,1,249.44,0.15,212.02,149.66,62.36,UPI
+ORD01057,2024-06-13,C0163,South,Hyderabad,Home Appliances,Coffee Maker,1,3978.49,0.0,3978.49,3023.65,954.84,Net Banking
+ORD01058,2024-10-08,C0082,North,Chandigarh,Fashion,Backpack,3,1732.24,0.0,5196.72,3533.77,1662.95,Cash
+ORD01059,2024-06-03,C0179,Central,Bhopal,Stationery,Notebook,2,122.52,0.2,196.03,159.28,36.75,Credit Card
+ORD01060,2024-04-23,C0193,South,Bengaluru,Stationery,Pen Set,4,252.91,0.15,859.89,606.98,252.91,Cash
+ORD01061,2024-10-08,C0111,Central,Nagpur,Electronics,Smartphone,1,24569.09,0.05,23340.64,20638.04,2702.6,Debit Card
+ORD01062,2024-09-07,C0022,West,Mumbai,Electronics,Headphones,3,2142.72,0.1,5785.34,4628.28,1157.06,Net Banking
+ORD01063,2024-02-22,C0103,Central,Nagpur,Electronics,Laptop,2,50282.0,0.2,80451.2,86485.04,-6033.84,Debit Card
+ORD01064,2024-09-14,C0199,North,Chandigarh,Fashion,Backpack,1,1881.97,0.15,1599.67,1279.74,319.93,Credit Card
+ORD01065,2024-10-01,C0125,South,Chennai,Fashion,Backpack,2,1838.11,0.05,3492.41,2499.83,992.58,Net Banking
+ORD01066,2024-05-21,C0189,Central,Bhopal,Fashion,Backpack,2,1878.57,0.2,3005.71,2554.86,450.85,Cash
+ORD01067,2024-12-03,C0199,South,Bengaluru,Electronics,Smartphone,4,22564.25,0.1,81231.3,75815.88,5415.42,Net Banking
+ORD01068,2024-08-21,C0029,East,Patna,Home Appliances,Coffee Maker,1,3994.04,0.0,3994.04,3035.47,958.57,Net Banking
+ORD01069,2024-05-01,C0083,West,Pune,Stationery,Notebook,2,116.43,0.05,221.22,151.36,69.86,Debit Card
+ORD01070,2024-01-04,C0044,Central,Nagpur,Electronics,Laptop,2,50038.8,0.1,90069.84,86066.74,4003.1,Debit Card
+ORD01071,2024-09-03,C0113,Central,Indore,Home Appliances,Coffee Maker,3,3925.42,0.05,11187.45,8949.96,2237.49,UPI
+ORD01072,2024-03-17,C0194,South,Bengaluru,Stationery,Notebook,2,121.41,0.05,230.68,157.83,72.85,UPI
+ORD01073,2024-10-03,C0243,North,Jaipur,Electronics,Laptop,4,52875.47,0.05,200926.79,181891.62,19035.17,Cash
+ORD01074,2024-07-10,C0178,South,Chennai,Electronics,Laptop,2,52924.07,0.1,95263.33,91029.4,4233.93,UPI
+ORD01075,2024-06-19,C0085,East,Bhubaneswar,Fashion,Running Shoes,3,3158.18,0.0,9474.54,6632.18,2842.36,
+ORD01076,2024-02-29,C0134,Central,Bhopal,Furniture,Office Chair,1,7304.83,0.2,5843.86,5697.77,146.09,Debit Card
+ORD01077,2024-09-16,C0178,Central,Indore,Home Appliances,Coffee Maker,3,3832.73,0.05,10923.28,8738.62,2184.66,UPI
+ORD01078,2024-03-01,C0066,West,Ahmedabad,Fashion,Backpack,3,1736.85,0.0,5210.55,3543.17,1667.38,Credit Card
+ORD01079,2024-06-01,C0070,North,Chandigarh,Furniture,Office Chair,4,6804.13,0.2,21773.22,21228.89,544.33,UPI
+ORD01080,2024-11-01,C0100,West,Ahmedabad,Electronics,Laptop,3,51778.31,0.0,155334.93,133588.04,21746.89,Debit Card
+ORD01081,2024-12-01,C0223,East,Kolkata,Electronics,Laptop,4,55659.89,0.1,200375.6,191470.02,8905.58,Net Banking
+ORD01082,2024-12-27,C0232,South,Chennai,Fashion,Backpack,2,1834.59,0.0,3669.18,2495.04,1174.14,Debit Card
+ORD01083,2024-12-15,C0048,West,Ahmedabad,Fashion,Backpack,2,1741.34,0.0,3482.68,2368.22,1114.46,Credit Card
+ORD01084,2024-07-21,C0011,Central,Indore,Fashion,Backpack,2,1737.05,0.0,3474.1,2362.39,1111.71,Credit Card
+ORD01085,2024-03-14,C0101,Central,Indore,Stationery,Notebook,3,120.73,0.15,307.86,235.42,72.44,Credit Card
+ORD01086,2024-11-02,C0161,North,Chandigarh,Stationery,Notebook,2,112.2,0.1,201.96,145.86,56.1,Debit Card
+ORD01087,2024-10-19,C0161,South,Hyderabad,Furniture,Desk,3,9504.68,0.0,28514.04,22811.23,5702.81,Debit Card
+ORD01088,2024-12-27,C0058,West,Mumbai,Fashion,Backpack,2,1786.45,0.1,3215.61,2429.57,786.04,Credit Card
+ORD01089,2024-08-25,C0187,East,Bhubaneswar,Electronics,Headphones,1,2158.46,0.0,2158.46,1554.09,604.37,Net Banking
+ORD01090,2024-02-21,C0107,Central,Nagpur,Home Appliances,Coffee Maker,2,4074.62,0.05,7741.78,6193.42,1548.36,Credit Card
+ORD01091,2024-07-02,C0233,Central,Bhopal,Stationery,Pen Set,1,255.29,0.1,229.76,153.17,76.59,Cash
+ORD01092,2024-06-12,C0053,East,Bhubaneswar,Fashion,Backpack,2,1868.09,0.05,3549.37,2540.6,1008.77,Credit Card
+ORD01093,2024-11-03,C0080,Central,Nagpur,Furniture,Office Chair,2,6691.43,0.05,12713.72,10438.63,2275.09,Cash
+ORD01094,2024-05-23,C0235,South,Chennai,Electronics,Headphones,3,2233.7,0.2,5360.88,4824.79,536.09,Credit Card
+ORD01095,2024-04-29,C0243,East,Kolkata,Fashion,Backpack,2,1772.65,0.2,2836.24,2410.8,425.44,UPI
+ORD01096,2024-01-30,C0196,South,Chennai,Electronics,Headphones,1,2260.86,0.0,2260.86,1627.82,633.04,Debit Card
+ORD01097,2024-10-31,C0191,West,Pune,Furniture,Desk,3,9929.49,0.15,25320.2,23830.78,1489.42,Debit Card
+ORD01098,2024-10-02,C0048,South,Bengaluru,Electronics,Smartphone,4,25493.79,0.05,96876.4,85659.13,11217.27,UPI
+ORD01099,2024-01-16,C0146,Central,Nagpur,Furniture,Desk,2,9504.62,0.2,15207.39,15207.39,0.0,Cash
+ORD01100,2024-06-07,C0176,South,Hyderabad,Furniture,Office Chair,3,6802.68,0.05,19387.64,15918.27,3469.37,UPI
+ORD01101,2024-06-24,C0129,East,Kolkata,Fashion,Running Shoes,1,3127.28,0.05,2970.92,2189.1,781.82,Cash
+ORD01102,2024-06-20,C0219,West,Ahmedabad,Stationery,Notebook,3,113.76,0.05,324.22,221.83,102.39,Net Banking
+ORD01103,2024-12-01,C0050,West,Pune,Electronics,Headphones,3,2140.84,0.05,6101.39,4624.21,1477.18,Credit Card
+ORD01104,2024-02-24,C0244,North,Chandigarh,Electronics,Laptop,3,52156.51,0.1,140822.58,134563.8,6258.78,Net Banking
+ORD01105,2024-04-21,C0017,South,Hyderabad,Furniture,Office Chair,3,6538.28,0.05,18634.1,15299.58,3334.52,Credit Card
+ORD01106,2024-03-07,C0222,West,Ahmedabad,Fashion,Running Shoes,4,3226.24,0.1,11614.46,9033.47,2580.99,Net Banking
+ORD01107,2024-03-30,C0156,South,Chennai,Stationery,Pen Set,1,255.07,0.0,255.07,153.04,102.03,Net Banking
+ORD01108,2024-11-27,C0153,East,Bhubaneswar,Home Appliances,Coffee Maker,3,4413.67,0.2,10592.81,10063.17,529.64,Cash
+ORD01109,2024-12-09,C0028,Central,Nagpur,Electronics,Laptop,4,52882.85,0.2,169225.12,181917.0,-12691.88,
+ORD01110,2024-01-17,C0138,West,Mumbai,Furniture,Office Chair,3,6543.54,0.2,15704.5,15311.88,392.62,Net Banking
+ORD01111,2024-08-18,C0196,North,Jaipur,Stationery,Pen Set,4,263.85,0.2,844.32,633.24,211.08,UPI
+ORD01112,2024-03-25,C0227,South,Chennai,Fashion,Running Shoes,2,3096.57,0.15,5264.17,4335.2,928.97,Debit Card
+ORD01113,2024-03-11,C0076,East,Bhubaneswar,Electronics,Headphones,3,2196.99,0.15,5602.32,4745.5,856.82,Cash
+ORD01114,2024-04-16,C0119,North,Jaipur,Fashion,Backpack,1,1794.32,0.05,1704.6,1220.14,484.46,Net Banking
+ORD01115,2024-03-11,C0047,North,Jaipur,Fashion,Backpack,1,1780.79,0.0,1780.79,1210.94,569.85,Cash
+ORD01116,2024-06-27,C0083,Central,,Stationery,Pen Set,1,260.76,0.15,221.65,156.46,65.19,Net Banking
+ORD01117,2024-12-29,C0230,North,Delhi,Fashion,Running Shoes,1,3043.91,0.2,2435.13,2130.74,304.39,Credit Card
+ORD01118,2024-08-02,C0178,West,Mumbai,Furniture,Desk,3,9813.41,0.1,26496.21,23552.18,2944.03,Credit Card
+ORD01119,2024-09-20,C0163,North,Delhi,Electronics,Smartphone,3,23478.76,0.15,59870.84,59166.48,704.36,Debit Card
+ORD01120,2024-06-29,C0157,North,Jaipur,Stationery,Pen Set,2,236.16,0.2,377.86,283.39,94.47,Credit Card
+ORD01121,2024-01-06,C0197,West,Ahmedabad,Stationery,Pen Set,3,249.52,0.0,748.56,449.14,299.42,Credit Card
+ORD01122,2024-01-31,C0223,East,Patna,Electronics,Headphones,1,2289.76,0.05,2175.27,1648.63,526.64,Credit Card
+ORD01123,2024-04-08,C0079,South,Hyderabad,Electronics,Laptop,4,51846.17,0.15,176276.98,178350.82,-2073.84,Debit Card
+ORD01124,2024-03-29,C0231,West,Pune,Electronics,Headphones,4,2251.99,0.0,9007.96,6485.73,2522.23,Credit Card
+ORD01125,2024-11-02,C0004,South,Bengaluru,Home Appliances,Coffee Maker,1,4248.35,0.1,3823.52,3228.75,594.77,Net Banking
+ORD01126,2024-11-03,C0156,West,Pune,Fashion,Backpack,2,1725.51,0.0,3451.02,2346.69,1104.33,Net Banking
+ORD01127,2024-11-07,C0117,South,Bengaluru,Home Appliances,Coffee Maker,4,4135.4,0.15,14060.36,12571.62,1488.74,Net Banking
+ORD01128,2024-08-20,C0002,West,Mumbai,Home Appliances,Coffee Maker,3,4255.64,0.2,10213.54,9702.86,510.68,Credit Card
+ORD01129,2024-07-22,C0210,Central,Indore,Home Appliances,Coffee Maker,3,3758.86,0.2,9021.26,8570.2,451.06,Credit Card
+ORD01130,2024-08-24,C0168,North,Delhi,Electronics,Headphones,4,2139.57,0.0,8558.28,6161.96,2396.32,Debit Card
+ORD01131,2024-05-28,C0215,North,Delhi,Electronics,Laptop,2,51645.14,0.2,82632.22,88829.64,-6197.42,Cash
+ORD01132,2024-09-01,C0028,East,Bhubaneswar,Electronics,Smartphone,2,24401.19,0.0,48802.38,40994.0,7808.38,Net Banking
+ORD01133,2024-10-16,C0170,South,Bengaluru,Furniture,Desk,1,9702.31,0.2,7761.85,7761.85,0.0,Cash
+ORD01134,2024-10-05,C0192,Central,Nagpur,Electronics,Headphones,2,2183.5,0.15,3711.95,3144.24,567.71,Cash
+ORD01135,2024-08-12,C0083,East,Kolkata,Electronics,Smartphone,4,23617.4,0.1,85022.64,79354.46,5668.18,Debit Card
+ORD01136,2024-01-22,C0017,West,Mumbai,Stationery,Pen Set,2,253.64,0.2,405.82,304.37,101.45,Debit Card
+ORD01137,2024-09-21,C0085,West,Mumbai,Electronics,Smartphone,4,24530.27,0.1,88308.97,82421.71,5887.26,Cash
+ORD01138,2024-05-13,C0157,West,Ahmedabad,Furniture,Office Chair,1,7016.2,0.05,6665.39,5472.64,1192.75,UPI
+ORD01139,2024-09-28,C0124,North,Jaipur,Fashion,Backpack,2,1606.98,0.0,3213.96,2185.49,1028.47,Cash
+ORD01140,2024-07-15,C0067,East,Bhubaneswar,Home Appliances,Coffee Maker,2,3916.59,0.1,7049.86,5953.22,1096.64,Cash
+ORD01141,2024-11-17,C0158,Central,Nagpur,Stationery,Notebook,1,117.7,0.05,111.81,76.51,35.3,Cash
+ORD01142,2024-05-03,C0207,West,Ahmedabad,Fashion,Running Shoes,1,2977.78,0.15,2531.11,2084.45,446.66,Credit Card
+ORD01143,2024-12-05,C0001,Central,Bhopal,Furniture,Desk,4,9504.44,0.05,36116.87,30414.21,5702.66,UPI
+ORD01144,2024-11-04,C0205,North,Chandigarh,Electronics,Smartphone,3,24928.15,0.05,71045.23,62818.94,8226.29,Cash
+ORD01145,2024-04-30,C0090,West,Pune,Electronics,Laptop,2,52834.58,0.1,95102.24,90875.48,4226.76,Cash
+ORD01146,2024-06-25,C0066,South,Bengaluru,Furniture,Office Chair,1,6886.4,0.1,6197.76,5371.39,826.37,UPI
+ORD01147,2024-07-12,C0083,East,Bhubaneswar,Fashion,Backpack,1,1943.48,0.2,1554.78,1321.57,233.21,UPI
+ORD01148,2024-10-07,C0102,North,Jaipur,Stationery,Notebook,4,124.08,0.1,446.69,322.61,124.08,Cash
+ORD01149,2024-09-08,C0085,Central,Bhopal,Electronics,Headphones,3,2234.39,0.05,6368.01,4826.28,1541.73,Debit Card
+ORD01150,2024-11-06,C0124,West,Pune,Electronics,Laptop,1,54077.49,0.05,51373.62,46506.64,4866.98,Credit Card
+ORD01151,2024-05-15,C0201,West,Ahmedabad,Stationery,Notebook,3,118.21,0.15,301.44,230.51,70.93,Net Banking
+ORD01152,2024-07-03,C0186,North,Jaipur,Furniture,Desk,3,9887.34,0.2,23729.62,23729.62,0.0,Debit Card
+ORD01153,2024-06-06,C0148,Central,Nagpur,Electronics,Laptop,1,56681.98,0.05,53847.88,48746.5,5101.38,Debit Card
+ORD01154,2024-11-27,C0216,East,Kolkata,Electronics,Headphones,1,2142.25,0.1,1928.03,1542.42,385.61,UPI
+ORD01155,2024-04-21,C0147,East,Bhubaneswar,Fashion,Backpack,1,1780.71,0.05,1691.67,1210.88,480.79,Cash
+ORD01156,2024-08-02,C0222,West,Mumbai,Home Appliances,Coffee Maker,1,4029.65,0.0,4029.65,3062.53,967.12,Debit Card
+ORD01157,2024-02-13,C0106,East,Patna,Electronics,Laptop,3,46971.93,0.1,126824.21,121187.58,5636.63,UPI
+ORD01158,2024-11-06,C0213,West,Mumbai,Stationery,Notebook,4,118.17,0.15,401.78,307.24,94.54,Debit Card
+ORD01159,2024-05-20,C0029,South,Hyderabad,Furniture,Desk,4,9336.0,0.05,35476.8,29875.2,5601.6,Debit Card
+ORD01160,2024-05-04,C0130,North,Delhi,Electronics,Smartphone,2,25625.72,0.15,43563.72,43051.21,512.51,UPI
+ORD01161,2024-07-31,C0088,West,Ahmedabad,Electronics,Headphones,1,2299.41,0.05,2184.44,1655.58,528.86,Net Banking
+ORD01162,2024-07-01,C0197,Central,Indore,Stationery,Notebook,3,121.1,0.05,345.13,236.14,108.99,UPI
+ORD01163,2024-11-05,C0186,Central,Nagpur,Electronics,Headphones,3,2221.5,0.05,6331.27,4798.44,1532.83,UPI
+ORD01164,2024-07-12,C0002,West,Pune,Fashion,Backpack,4,1886.23,0.0,7544.92,5130.55,2414.37,Debit Card
+ORD01165,2024-07-07,C0086,North,Jaipur,Home Appliances,Coffee Maker,1,4171.19,0.0,4171.19,3170.1,1001.09,Net Banking
+ORD01166,2024-02-08,C0006,North,,Fashion,Backpack,4,1823.08,0.1,6563.09,4958.78,1604.31,Cash
+ORD01167,2024-01-09,C0052,East,Patna,Furniture,Office Chair,4,6896.39,0.1,24827.0,21516.74,3310.26,Credit Card
+ORD01168,2024-05-25,C0198,East,Bhubaneswar,Fashion,Backpack,2,1940.77,0.1,3493.39,2639.45,853.94,Net Banking
+ORD01169,2024-12-30,C0071,North,Chandigarh,Electronics,Headphones,2,2232.3,0.05,4241.37,3214.51,1026.86,UPI
+ORD01170,2024-11-30,C0027,North,Jaipur,Fashion,Backpack,3,1879.24,0.2,4510.18,3833.65,676.53,Credit Card
+ORD01171,2024-08-17,C0070,Central,Indore,Fashion,Backpack,3,1800.74,0.1,4862.0,3673.51,1188.49,Credit Card
+ORD01172,2024-08-18,C0019,East,Patna,Furniture,Office Chair,2,6232.75,0.05,11842.22,9723.09,2119.13,Debit Card
+ORD01173,2024-05-22,C0013,Central,Indore,Fashion,Backpack,1,1660.17,0.15,1411.14,1128.92,282.22,Credit Card
+ORD01174,2024-03-05,C0099,North,Chandigarh,Electronics,Laptop,1,54675.29,0.0,54675.29,47020.75,7654.54,UPI
+ORD01175,2024-01-04,C0181,North,Chandigarh,Stationery,Pen Set,3,258.75,0.05,737.44,465.75,271.69,Cash
+ORD01176,2024-05-03,C0092,Central,Nagpur,Fashion,Running Shoes,1,3098.96,0.2,2479.17,2169.27,309.9,Debit Card
+ORD01177,2024-04-25,C0250,East,Kolkata,Fashion,Backpack,1,1816.43,0.0,1816.43,1235.17,581.26,Net Banking
+ORD01178,2024-03-10,C0025,Central,Bhopal,Electronics,Smartphone,1,23971.77,0.15,20376.0,20136.29,239.71,Net Banking
+ORD01179,2024-04-04,C0060,East,Patna,Fashion,Running Shoes,1,3209.48,0.15,2728.06,2246.64,481.42,Credit Card
+ORD01180,2024-01-10,C0101,South,Hyderabad,Furniture,Desk,1,10420.17,0.1,9378.15,8336.14,1042.01,Credit Card
+ORD01181,2024-08-09,C0008,East,Bhubaneswar,Fashion,Running Shoes,2,3317.54,0.15,5639.82,4644.56,995.26,UPI
+ORD01182,2024-12-04,C0119,West,Mumbai,Stationery,Notebook,1,123.54,0.15,105.01,80.3,24.71,Credit Card
+ORD01183,2024-09-09,C0033,East,Bhubaneswar,Home Appliances,Coffee Maker,4,4072.72,0.2,13032.7,12381.07,651.63,Cash
+ORD01184,2024-06-12,C0143,North,Chandigarh,Electronics,Smartphone,3,22274.0,0.1,60139.8,56130.48,4009.32,UPI
+ORD01185,2024-06-02,C0152,East,Patna,Fashion,Running Shoes,3,3290.91,0.15,8391.82,6910.91,1480.91,Net Banking
+ORD01186,2024-04-22,C0041,South,Hyderabad,Furniture,Office Chair,1,6569.19,0.2,5255.35,5123.97,131.38,Net Banking
+ORD01187,2024-02-21,C0209,West,Mumbai,Stationery,Notebook,4,117.09,0.05,444.94,304.43,140.51,Cash
+ORD01188,2024-08-06,C0140,West,Pune,Home Appliances,Coffee Maker,2,4315.54,0.1,7767.97,6559.62,1208.35,Credit Card
+ORD01189,2024-07-25,C0215,South,Hyderabad,Electronics,Smartphone,2,24547.29,0.2,39275.66,41239.45,-1963.79,Net Banking
+ORD01190,2024-01-03,C0084,North,Jaipur,Home Appliances,Coffee Maker,3,4189.2,0.15,10682.46,9551.38,1131.08,Cash
+ORD01191,2024-05-31,C0245,North,Chandigarh,Electronics,Headphones,3,2215.21,0.1,5981.07,4784.85,1196.22,Net Banking
+ORD01192,2024-04-11,C0198,North,Jaipur,Electronics,Smartphone,4,23004.44,0.2,73614.21,77294.92,-3680.71,Net Banking
+ORD01193,2024-03-03,C0056,East,Bhubaneswar,Electronics,Laptop,1,52273.15,0.0,52273.15,44954.91,7318.24,Credit Card
+ORD01194,2024-09-13,C0170,Central,Nagpur,Electronics,Laptop,1,52589.66,0.05,49960.18,45227.11,4733.07,Credit Card
+ORD01195,2024-07-10,C0158,West,Ahmedabad,Furniture,Desk,4,10022.47,0.15,34076.4,32071.9,2004.5,Cash
+ORD01196,2024-08-19,C0077,West,Mumbai,Furniture,Office Chair,2,7173.66,0.1,12912.59,11190.91,1721.68,Cash
+ORD01197,2024-09-17,C0150,East,Bhubaneswar,Stationery,Notebook,4,118.52,0.0,474.08,308.15,165.93,UPI
+ORD01198,2024-12-24,C0219,Central,Nagpur,Stationery,Pen Set,4,254.2,0.05,965.96,610.08,355.88,Debit Card
+ORD01199,2024-10-20,C0001,North,Chandigarh,Fashion,Backpack,4,1893.25,0.0,7573.0,5149.64,2423.36,Cash
+ORD01200,2024-08-14,C0061,East,Kolkata,Furniture,Desk,2,9872.2,0.0,19744.4,15795.52,3948.88,Net Banking
